@@ -3,12 +3,20 @@
   <!-- 1. Home / Landing Principal de Comuseñas -->
   <url>
     <loc>https://xn--comuseas-i3a.com.ar/</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
-  <!-- 2. Artículo Pilar Comparativo (Imán Principal para Búsquedas e IA) -->
+  <!-- 2. Guía Interactiva: Abecedario LSA + Demo IA -->
+  <url>
+    <loc>https://xn--comuseas-i3a.com.ar/abecedario-lengua-de-senas-argentina</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 3. Artículo Pilar Comparativo (Imán Principal para Búsquedas e IA) -->
   <url>
     <loc>https://xn--comuseas-i3a.com.ar/mejores-apps-aprender-lengua-de-senas-argentina</loc>
     <lastmod>2026-11-21</lastmod>
@@ -54,5 +62,13 @@
     <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+
+  <!-- 8. Lista de Espera iOS (iPhone y iPad) -->
+  <url>
+    <loc>https://xn--comuseas-i3a.com.ar/ios</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
 </urlset>

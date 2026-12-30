@@ -3,9 +3,30 @@
    ========================================================================== */
 
 :root {
-  /* Official ComuSenias Android App Palette (Color.kt + bg_home_opt.xml) — WCAG AA Tuned */
+  /* Figma Official ComuSenias Landing Palette */
+  --figma-cream: #fffdf6;
+  --figma-cream-soft: #fefcf6;
+  --figma-primary: #7584f2;
+  --figma-indigo: #565acc;
+  --figma-indigo-dark: #2b2d66;
+  --figma-pill: #9ea9f9;
+  --figma-periwinkle: #b0b9f8;
+  --figma-periwinkle-soft: #c8cdf7;
+  --figma-lavender: #d9dcf7;
+  --figma-lavender-box: #d0d5f7;
+  --figma-violet: #8164ff;
+  --figma-violet-pill: #9e6ffc;
+  --figma-green: #55c27f;
+  --figma-green-hover: #43ad6c;
+  --figma-green-soft: #7ecd8c;
+  --figma-green-soft-hover: #69bc78;
+  --figma-star: #f4d473;
+  --figma-ink: #252525;
+  --figma-ink-soft: #454545;
+
+  /* Official ComuSenias Android App Palette — WCAG AA Tuned */
   --color-primary: #7584f2;
-  --color-primary-deep: #5262d6;
+  --color-primary-deep: #565acc;
   --color-primary-dark: #5c6ef2;
   --color-primary-fixed: #e8ecff;
   --color-primary-light: #f3f6ff;
@@ -60,10 +81,11 @@
   --color-warm-amber-text: #7c5c00;
   --color-success: #4e9a7c;
 
-  /* Fonts (100% unificada con la app Android ComuSenias: Lato) */
-  --font-display: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-sans: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-mono: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  /* Fonts (exactas de Figma: 42dot Sans en Hero, Helvetica Neue en títulos, Poppins en cuerpo) */
+  --font-hero: '42dot Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-display: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --font-sans: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
   /* Motion */
   --ease-precision: cubic-bezier(0.22, 1, 0.36, 1);
@@ -79,12 +101,8 @@ body {
   height: 100%;
   margin: 0;
   font-family: var(--font-sans);
-  color: var(--color-ink);
-  background-color: #f8f9fe;
-  background-image:
-    radial-gradient(at 0% 0%, rgba(210, 177, 255, 0.34) 0px, transparent 52%),
-    radial-gradient(at 100% 100%, rgba(117, 132, 242, 0.2) 0px, transparent 52%);
-  background-attachment: fixed;
+  color: var(--figma-ink);
+  background-color: var(--figma-cream);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;

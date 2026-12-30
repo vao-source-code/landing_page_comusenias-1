@@ -1,116 +1,111 @@
-<!-- Main Content -->
-<main class="flex-grow-1 calm-main">
+<main class="figma-landing flex-grow-1">
 
   <!-- =====================================================================
-       HERO SECTION (EQUILIBRIO SERENO DE 4ce3c65 + PALETA OFICIAL #7584F2)
+       1. HERO SECTION (Figma Desktop - 1: #FFFDF6 → #B0B9F8)
        ===================================================================== -->
-  <section class="position-relative py-5">
-    <div class="container py-lg-5">
-      <div class="row align-items-center g-5">
-
-        <!-- Left Warm Copy -->
-        <div class="col-12 col-md-6 text-center text-md-start">
-          <h1 class="font-display-lg mb-4 text-brand-deep">
-            Comuseñas: App de Lengua de Señas Argentina con Inteligencia Artificial
+  <section id="inicio" class="figma-sec-hero position-relative overflow-hidden">
+    <div class="container figma-container position-relative z-1">
+      <div class="row align-items-lg-start g-4 g-lg-5">
+        <!-- Left Copy & CTAs -->
+        <div class="col-12 col-lg-6 text-center text-lg-start hero-copy-col">
+          <h1 class="figma-hero-title mb-4">
+            Aprendé<br />
+            Lengua de Señas Jugando
           </h1>
-          <p class="font-body-lg text-on-surface-variant mb-4 mx-auto mx-md-0" style="max-width: 520px;">
-            Aprendé LSA de forma interactiva, lúdica e inclusiva. Nuestra app utiliza reconocimiento de gestos por cámara para acompañar a <strong>niños, familias y especialistas</strong> en tiempo real.
+
+          <p class="figma-hero-subtitle mb-4 mx-auto mx-lg-0">
+            Un juego interactivo con cámara inteligente para que niños, familias y escuelas aprendan LSA paso a paso, ganando estrellas y practicando a su ritmo.
           </p>
 
-          <div class="d-flex flex-column flex-sm-row align-items-center justify-content-center justify-content-md-start gap-3 mb-4">
+          <div class="figma-hero-actions d-flex flex-column flex-sm-row align-items-center justify-content-center justify-content-lg-start gap-3">
             <a
               target="_blank"
               rel="noopener noreferrer"
               href="https://play.google.com/store/apps/details?id=com.ars.comusenias&hl=es_AR"
-              class="btn-calm-primary"
+              class="figma-btn-hero-green"
             >
-              <span class="material-symbols-outlined fs-4" aria-hidden="true">shop</span>
-              <span class="text-start lh-sm">
-                <span class="d-block text-uppercase" style="font-size: 9px; opacity: 0.88; letter-spacing: 0.05em;">Disponible gratis en</span>
-                <span class="fs-6 fw-bold">Google Play</span>
-              </span>
+              <span class="material-symbols-outlined figma-btn-hero-icon" aria-hidden="true">download</span>
+              <span class="text-start lh-sm">Descargar<br class="d-none d-sm-inline" /> Comuseñas</span>
             </a>
 
             <button
               type="button"
-              class="btn-calm-outline"
+              class="figma-btn-hero-cream"
               (click)="scrollToInteractiveDemo()"
             >
-              <span class="material-symbols-outlined" style="font-size: 20px;" aria-hidden="true">photo_camera</span>
-              <span>Probar vocales con cámara</span>
-            </button>
-          </div>
-
-          <div class="d-flex flex-wrap align-items-center justify-content-center justify-content-md-start gap-3">
-            <span class="calm-trust-note d-inline-flex align-items-center gap-1">
-              <span class="material-symbols-outlined text-warning" style="font-size: 18px;" aria-hidden="true">star</span>
-              <strong class="text-ink">4.8</strong>
-              <span class="text-on-surface-variant small">en Google Play · +150 reseñas</span>
-            </span>
-
-            <button type="button" (click)="openSupportModal()" class="btn-calm-support">
-              <span class="material-symbols-outlined" style="font-size: 16px;" aria-hidden="true">volunteer_activism</span>
-              <span>Ayudanos a mantenerla gratis</span>
+              Probar demo ahora
             </button>
           </div>
         </div>
 
-        <!-- Right Warm Luminous Girl Portrait (Clean, dignified, zero HUD over her face) -->
-        <div class="col-12 col-md-6 d-flex justify-content-center position-relative">
-          <div class="hero-soft-blob" aria-hidden="true"></div>
-          <div class="hero-portrait-frame position-relative">
-            <img
-              src="assets/nina.webp"
-              alt="Niña sonriendo mientras aprende Lengua de Señas Argentina con Comuseñas"
-              width="450"
-              height="450"
-              fetchpriority="high"
-              class="w-100 h-100 object-fit-cover"
-            />
-          </div>
+        <!-- Right Hand + App Phone Mockup over Deco Ring -->
+        <div class="col-12 col-lg-6 position-relative d-flex justify-content-center justify-content-lg-end hero-visual-col">
+          <img
+            src="assets/figma/deco-ring.webp"
+            alt=""
+            aria-hidden="true"
+            width="620"
+            height="610"
+            class="hero-deco-ring"
+          />
+          <img
+            src="assets/figma/hero-hand-phone.webp"
+            alt="Mano sosteniendo un celular con la aplicación Comuseñas mostrando los niveles de Lengua de Señas Argentina"
+            width="520"
+            height="750"
+            fetchpriority="high"
+            class="hero-hand-img"
+          />
         </div>
-
       </div>
     </div>
   </section>
 
   <!-- =====================================================================
-       VALIDADOR Y TRADUCTOR IA (3 GLASS CARDS LIMPIAS DE 4ce3c65)
+       2. ¿CÓMO FUNCIONA COMUSEÑAS? (Figma Desktop - 2: #BEC6F8 → #FFFDF6)
        ===================================================================== -->
-  <section id="traductor-ia" class="py-5 text-center">
-    <div class="container">
-      <h2 class="font-headline-lg mb-3 text-brand-deep">¿Cómo funciona nuestro validador de señas por IA?</h2>
-      <p class="font-body-lg text-on-surface-variant mb-5 mx-auto" style="max-width: 680px;">
-        Nuestra aplicación integra tecnología accesible para acompañar el aprendizaje y la comunicación inclusiva en Argentina.
-      </p>
+  <section id="como-funciona" class="figma-sec-how">
+    <div class="container figma-container">
+      <div class="text-center mb-5 reveal-on-scroll">
+        <h2 class="figma-section-title mb-3">¿Cómo funciona Comuseñas?</h2>
+        <p class="figma-section-subtitle mx-auto mb-0">
+          Combinamos juego, videos claros e inteligencia artificial para que cada práctica sea divertida, accesible y sin barreras.
+        </p>
+      </div>
 
       <div class="row row-cols-1 row-cols-md-3 g-4">
         <div class="col reveal-on-scroll">
-          <article class="glass-card feature-card h-100 d-flex flex-column align-items-center text-center p-4">
-            <span class="material-symbols-outlined mb-3 feature-icon" aria-hidden="true">photo_camera</span>
-            <h3 class="font-title-md mb-3 text-brand-deep">Reconocimiento en tiempo real</h3>
-            <p class="font-body-md text-on-surface-variant small mb-0">
-              Usamos la cámara de tu celular para analizar la posición de tus manos y expresiones, brindando devoluciones claras e instantáneas.
+          <article class="figma-feature-card h-100">
+            <div class="figma-icon-square mb-4" aria-hidden="true">
+              <span class="material-symbols-outlined">photo_camera</span>
+            </div>
+            <h3 class="figma-card-title mb-3">Cámara inteligente en vivo</h3>
+            <p class="figma-card-body mb-0">
+              La app mira cómo ponés tus manos con la cámara del celular y te avisa al instante cuando la seña está bien hecha.
             </p>
           </article>
         </div>
 
         <div class="col reveal-on-scroll delay-100">
-          <article class="glass-card feature-card h-100 d-flex flex-column align-items-center text-center p-4">
-            <span class="material-symbols-outlined mb-3 feature-icon" aria-hidden="true">menu_book</span>
-            <h3 class="font-title-md mb-3 text-brand-deep">Diccionario visual de LSA</h3>
-            <p class="font-body-md text-on-surface-variant small mb-0">
-              Módulos educativos organizados por situaciones cotidianas en Lengua de Señas Argentina oficial (Ley 27.710).
+          <article class="figma-feature-card h-100">
+            <div class="figma-icon-square mb-4" aria-hidden="true">
+              <span class="material-symbols-outlined">assignment</span>
+            </div>
+            <h3 class="figma-card-title mb-3">Mundos de todos los días</h3>
+            <p class="figma-card-body mb-0">
+              Explorá categorías cotidianas —vocales, colores, familia, saludos y emociones— en Lengua de Señas Argentina oficial.
             </p>
           </article>
         </div>
 
         <div class="col reveal-on-scroll delay-200">
-          <article class="glass-card feature-card h-100 d-flex flex-column align-items-center text-center p-4">
-            <span class="material-symbols-outlined mb-3 feature-icon" aria-hidden="true">sports_esports</span>
-            <h3 class="font-title-md mb-3 text-brand-deep">Aprendizaje lúdico y accesible</h3>
-            <p class="font-body-md text-on-surface-variant small mb-0">
-              Diseñado para derribar barreras de comunicación a través del juego, acompañando tanto en casa como en el aula.
+          <article class="figma-feature-card h-100">
+            <div class="figma-icon-square mb-4" aria-hidden="true">
+              <span class="material-symbols-outlined">emoji_events</span>
+            </div>
+            <h3 class="figma-card-title mb-3">Estrellas, niveles y diversión</h3>
+            <p class="figma-card-body mb-0">
+              Pensada para chicos y familias: cada logro se celebra para mantener la motivación tanto en casa como en la escuela.
             </p>
           </article>
         </div>
@@ -119,61 +114,428 @@
   </section>
 
   <!-- =====================================================================
-       MUCHO MÁS QUE UN JUEGO (ESENCIA PEDAGÓGICA DE 4ce3c65 + ROL QR)
+       3. 3 PASOS PARA EMPEZAR A JUGAR + REPRODUCTOR DE VIDEO EN CELULAR
+          (Figma Desktop - 2 bottom + Desktop - 3: #FEFCF6)
        ===================================================================== -->
-  <section class="py-5">
-    <div class="container">
+  <section id="demostracion" class="figma-sec-steps position-relative overflow-hidden">
+    <div class="container figma-container position-relative z-1">
+      <div class="text-center mb-5 reveal-on-scroll">
+        <h2 class="figma-section-title mb-3">3 pasos para empezar a jugar</h2>
+        <p class="figma-section-subtitle mx-auto mb-0">
+          En menos de dos minutos podés estar practicando tus primeras señas en casa o en el aula
+        </p>
+      </div>
+
       <div class="row align-items-center g-5">
-        <!-- Unified Clean Card -->
-        <div class="col-12 col-md-6 reveal-left">
-          <div class="glass-card p-4 d-flex flex-column gap-4 bg-white">
-            <div class="d-flex align-items-start gap-3">
-              <div class="pillar-circle flex-shrink-0">
-                <span class="material-symbols-outlined" aria-hidden="true">category</span>
-              </div>
-              <div>
-                <h3 class="font-label-bold mb-1 text-brand-deep">Categorías Temáticas</h3>
-                <p class="small text-on-surface-variant mb-0">
-                  Vocabulario cotidiano agrupado por temas como familia, comida, emociones, colores y escuela.
-                </p>
-              </div>
-            </div>
+        <!-- Left: Phone Mockup Video Player over Deco Ring -->
+        <div class="col-12 col-lg-5 d-flex justify-content-center position-relative reveal-left">
+          <img
+            src="assets/figma/deco-ring.webp"
+            alt=""
+            aria-hidden="true"
+            width="540"
+            height="530"
+            loading="lazy"
+            class="steps-deco-ring"
+          />
 
-            <div class="d-flex align-items-start gap-3">
-              <div class="pillar-circle flex-shrink-0">
-                <span class="material-symbols-outlined" aria-hidden="true">video_library</span>
-              </div>
-              <div>
-                <h3 class="font-label-bold mb-1 text-brand-deep">Videos Demostrativos</h3>
-                <p class="small text-on-surface-variant mb-0">
-                  Videos claros y precisos para cada seña, facilitando la imitación y la práctica en familia.
-                </p>
-              </div>
-            </div>
+          <div class="figma-phone-player">
+            <div class="figma-phone-notch" aria-hidden="true"></div>
+            <div class="figma-phone-screen">
+              <video
+                #presentationVideo
+                class="figma-phone-video"
+                poster="assets/video_poster_mobile.webp"
+                preload="none"
+                [muted]="true"
+                loop
+                playsinline
+                (click)="togglePlayVideo(presentationVideo)"
+                (play)="isVideoPlaying = true"
+                (pause)="onVideoPause()"
+              >
+                <source *ngIf="shouldLoadVideo" src="assets/video_presentacion_mobile.mp4" type="video/mp4" />
+              </video>
 
-            <div class="d-flex align-items-start gap-3">
-              <div class="pillar-circle flex-shrink-0">
-                <span class="material-symbols-outlined" aria-hidden="true">qr_code_scanner</span>
-              </div>
-              <div>
-                <h3 class="font-label-bold mb-1 text-brand-deep">Seguimiento por Código QR</h3>
-                <p class="small text-on-surface-variant mb-0">
-                  Padres, docentes y fonoaudiólogos pueden vincularse para ver el avance del niño y sumar observaciones.
-                </p>
+              <!-- Center Play overlay when paused -->
+              <button
+                *ngIf="!isVideoPlaying"
+                type="button"
+                class="figma-video-play-overlay"
+                (click)="togglePlayVideo(presentationVideo)"
+                aria-label="Reproducir video de demostración de Comuseñas"
+              >
+                <span class="material-symbols-outlined">play_arrow</span>
+              </button>
+
+              <!-- Bottom Video Controls -->
+              <div class="figma-video-controls">
+                <button
+                  type="button"
+                  class="figma-video-ctrl-btn"
+                  (click)="togglePlayVideo(presentationVideo)"
+                  [attr.aria-label]="isVideoPlaying ? 'Pausar video' : 'Reproducir video'"
+                >
+                  <span class="material-symbols-outlined" aria-hidden="true">
+                    {{ isVideoPlaying ? 'pause' : 'play_arrow' }}
+                  </span>
+                </button>
+
+                <button
+                  type="button"
+                  class="figma-video-ctrl-pill"
+                  (click)="toggleMuteVideo(presentationVideo)"
+                  [attr.aria-label]="isVideoMuted ? 'Activar sonido' : 'Silenciar'"
+                >
+                  <span class="material-symbols-outlined" aria-hidden="true">
+                    {{ isVideoMuted ? 'volume_off' : 'volume_up' }}
+                  </span>
+                  <span>{{ isVideoMuted ? 'Activar sonido' : 'Silenciar' }}</span>
+                </button>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Editorial Copy -->
-        <div class="col-12 col-md-6 px-md-4 reveal-right">
-          <h2 class="font-headline-lg mb-3 text-brand-deep">Mucho más que un juego</h2>
-          <p class="font-body-lg text-on-surface-variant mb-4">
-            Más del 90% de los niños con hipoacusia nacen en familias oyentes. Comuseñas está construida con una base pedagógica sólida para fomentar la inclusión y el desarrollo del lenguaje en un entorno seguro, cálido y estimulante.
+        <!-- Right: 3 Numbered Step Cards -->
+        <div class="col-12 col-lg-7">
+          <div class="figma-steps-stack">
+            <article class="figma-step-card reveal-right">
+              <div class="figma-step-badge" aria-hidden="true">1</div>
+              <div class="figma-step-content">
+                <h3 class="figma-step-title">Descargá la App gratis</h3>
+                <p class="figma-step-desc mb-0">
+                  Disponible gratis en Google Play (y próximamente iOS) sin suscripciones ni barreras.
+                </p>
+              </div>
+            </article>
+
+            <article class="figma-step-card reveal-right delay-150">
+              <div class="figma-step-badge" aria-hidden="true">2</div>
+              <div class="figma-step-content">
+                <h3 class="figma-step-title">¡Empezá a jugar al instante!</h3>
+                <p class="figma-step-desc mb-0">
+                  Abrí la app y practicá señas frente a la cámara desde el primer segundo, sin necesidad de registrarte.
+                </p>
+              </div>
+            </article>
+
+            <article class="figma-step-card reveal-right delay-300">
+              <div class="figma-step-badge" aria-hidden="true">3</div>
+              <div class="figma-step-content">
+                <h3 class="figma-step-title">Guardá tu progreso</h3>
+                <p class="figma-step-desc mb-0">
+                  Si querés guardar tus avances, elegir tu avatar o vincularte con un especialista por QR, registrate cuando quieras.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       4. DEMO INTERACTIVA DE VOCALES (Figma Desktop - 4: #9EA9F9 → #FEFCF6)
+       ===================================================================== -->
+  <section id="probar-demo" class="figma-sec-demo" style="scroll-margin-top: 90px;">
+    <div class="container figma-container">
+      <div class="text-center mb-5 reveal-on-scroll">
+        <h2 class="figma-section-title mb-3">Elegí una vocal y hacé tu primera seña</h2>
+        <p class="figma-section-subtitle mx-auto mb-0">
+          Empezá por la A, mirá la guía y apretá el botón para prender tu cámara cuando estés listo.
+        </p>
+      </div>
+
+      <div class="reveal-scale">
+        <app-sign-demo></app-sign-demo>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       5. ACOMPAÑAMIENTO REAL PARA FAMILIAS Y ESPECIALISTAS
+          (Figma Desktop - 5: #FFFFFF → #C9CEF8)
+       ===================================================================== -->
+  <section id="acompanamiento" class="figma-sec-families position-relative overflow-hidden">
+    <img
+      src="assets/figma/deco-ring.webp"
+      alt=""
+      aria-hidden="true"
+      width="720"
+      height="710"
+      loading="lazy"
+      class="families-deco-ring"
+    />
+
+    <div class="container figma-container position-relative z-1">
+      <div class="row align-items-center g-5">
+        <!-- Left Copy -->
+        <div class="col-12 col-lg-5 text-center text-lg-start reveal-left">
+          <h2 class="figma-section-title text-lg-start mb-4">
+            Acompañamiento real para familias y especialistas
+          </h2>
+          <p class="figma-families-copy mb-4">
+            Más del 90% de los niños sordos nacen en familias oyentes. Diseñamos Comuseñas junto a fonoaudiólogos y docentes integradores para acompañar el aprendizaje dentro y fuera del consultorio.
           </p>
-          <a routerLink="/especialistas-y-familias" class="btn-calm-link">
-            <span>Conocer el acompañamiento para familias y especialistas</span>
-            <span class="material-symbols-outlined" style="font-size: 19px;" aria-hidden="true">arrow_forward</span>
+          <a routerLink="/especialistas-y-familias" class="figma-btn-specialists">
+            <span>Ver panel para especialistas</span>
+            <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <!-- Right 3 Horizontal Cards -->
+        <div class="col-12 col-lg-7">
+          <div class="d-flex flex-column gap-4">
+            <article class="figma-pillar-card reveal-right">
+              <div class="figma-icon-square flex-shrink-0" aria-hidden="true">
+                <span class="material-symbols-outlined">category</span>
+              </div>
+              <div>
+                <h3 class="figma-pillar-title mb-2">Vocabulario de rutinas cotidianas</h3>
+                <p class="figma-pillar-desc mb-0">
+                  Palabras útiles para la vida diaria —familia, comida, emociones, escuela— que ayudan a conectar al niño con su entorno desde el primer día.
+                </p>
+              </div>
+            </article>
+
+            <article class="figma-pillar-card reveal-right delay-150">
+              <div class="figma-icon-square flex-shrink-0" aria-hidden="true">
+                <span class="material-symbols-outlined">video_library</span>
+              </div>
+              <div>
+                <h3 class="figma-pillar-title mb-2">Videos claros + corrección por IA</h3>
+                <p class="figma-pillar-desc mb-0">
+                  Primero miran el video modelo paso a paso y luego practican con la cámara para afianzar la postura de las manos con devolución inmediata.
+                </p>
+              </div>
+            </article>
+
+            <article class="figma-pillar-card reveal-right delay-300">
+              <div class="figma-icon-square flex-shrink-0" aria-hidden="true">
+                <span class="material-symbols-outlined">qr_code_scanner</span>
+              </div>
+              <div>
+                <h3 class="figma-pillar-title mb-2">Seguimiento por Código QR</h3>
+                <p class="figma-pillar-desc mb-0">
+                  Fonoaudiólogos, docentes y familiares pueden vincularse con un QR para ver avances, estadísticas de práctica y dejar notas personalizadas.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       6. TESTIMONIOS + COMUSEÑAS EN LOS MEDIOS
+          (Figma Desktop - 6: #FFFFFF → #C8CDF7)
+       ===================================================================== -->
+  <section id="testimonios" class="figma-sec-reviews">
+    <div class="container figma-container">
+      <div class="text-center mb-5 reveal-on-scroll">
+        <h2 class="figma-section-title mb-0">Lo que dicen las familias y especialistas</h2>
+      </div>
+
+      <div class="row row-cols-1 row-cols-md-2 g-4 mb-3">
+        <div class="col reveal-left">
+          <blockquote class="figma-review-card h-100 mb-0">
+            <div class="figma-stars mb-3" aria-label="5 de 5 estrellas">
+              <span class="material-symbols-outlined" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined" aria-hidden="true">star</span>
+            </div>
+            <p class="figma-review-text mb-4">
+              "¡Me encanta! ¡Gracias a sus creadores!... aprender LSA es pura inclusión. Trabajo en atención al cliente y tengo varios clientes Sordos... y poder entenderlos me llena de satisfacción. Yo hice el Curso de LSA en mi ciudad, el mismo dado por profes sordos."
+            </p>
+            <footer class="figma-review-footer">
+              <span class="figma-review-avatar avatar-violet" aria-hidden="true">V</span>
+              <span class="figma-review-author">Vale Piedrabuena</span>
+            </footer>
+          </blockquote>
+        </div>
+
+        <div class="col reveal-right">
+          <blockquote class="figma-review-card h-100 mb-0">
+            <div class="figma-stars mb-3" aria-label="5 de 5 estrellas">
+              <span class="material-symbols-outlined" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined" aria-hidden="true">star</span>
+              <span class="material-symbols-outlined" aria-hidden="true">star</span>
+            </div>
+            <p class="figma-review-text mb-4">
+              "Excelente, vale la pena, es inclusiva, y detrás hay mucho amor y trabajo. Gracias por pensar en las personas diferentes, por visibilizarlas y trabajar para ellas, haciendo estas cosas, y con tan buenos resultados. ¡Genios!"
+            </p>
+            <footer class="figma-review-footer">
+              <span class="figma-review-avatar avatar-periwinkle" aria-hidden="true">K</span>
+              <span class="figma-review-author">Karina Elida Touceda</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+
+      <div class="figma-rating-note mb-5 reveal-on-scroll">
+        <span class="material-symbols-outlined figma-rating-star" aria-hidden="true">star</span>
+        <span>4.8 en Google Play · +150 reseñas</span>
+      </div>
+
+      <!-- Comuseñas en los Medios -->
+      <div id="prensa" class="pt-4 text-center" style="scroll-margin-top: 90px;">
+        <h2 class="figma-section-title mb-3 reveal-on-scroll">Comuseñas en los Medios</h2>
+        <p class="figma-section-subtitle mx-auto mb-5 reveal-on-scroll">
+          Medios nacionales y universidades destacaron nuestro impacto en la inclusión y en la educación infantil
+        </p>
+
+        <div class="marquee-container">
+          <div class="marquee-content">
+            <div *ngFor="let item of pressItems" class="marquee-item">
+              <a
+                [href]="item.url"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="figma-press-card d-flex align-items-center justify-content-center text-decoration-none"
+                [title]="item.title"
+                [attr.aria-label]="item.title"
+              >
+                <img
+                  *ngIf="item.logo"
+                  [src]="item.logo"
+                  [alt]="item.name"
+                  width="170"
+                  height="46"
+                  loading="lazy"
+                  decoding="async"
+                  class="img-fluid press-logo"
+                  [class.press-logo-compact]="item.compact"
+                />
+                <span *ngIf="item.textLogo" class="press-text-logo">{{ item.textLogo }}</span>
+              </a>
+            </div>
+
+            <div *ngFor="let item of pressItems" class="marquee-item" aria-hidden="true">
+              <a
+                [href]="item.url"
+                target="_blank"
+                rel="noopener noreferrer"
+                tabindex="-1"
+                class="figma-press-card d-flex align-items-center justify-content-center text-decoration-none"
+              >
+                <img
+                  *ngIf="item.logo"
+                  [src]="item.logo"
+                  alt=""
+                  width="170"
+                  height="46"
+                  loading="lazy"
+                  decoding="async"
+                  class="img-fluid press-logo"
+                  [class.press-logo-compact]="item.compact"
+                />
+                <span *ngIf="item.textLogo" class="press-text-logo">{{ item.textLogo }}</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       7. CONOCÉ A LOS FUNDADORES (Figma Desktop - 7 + Group 14: #FEFCF6 → #C8CDF7)
+       ===================================================================== -->
+  <section id="fundadores" class="figma-sec-founders position-relative overflow-hidden" style="scroll-margin-top: 90px;">
+    <img
+      src="assets/figma/deco-ring.webp"
+      alt=""
+      aria-hidden="true"
+      width="560"
+      height="550"
+      loading="lazy"
+      class="founders-deco-ring"
+    />
+
+    <div class="container figma-container position-relative z-1">
+      <div class="text-center mb-5 reveal-on-scroll">
+        <h2 class="figma-section-title mb-3">Conocé a los Fundadores</h2>
+        <p class="figma-section-subtitle mx-auto mb-3">
+          Un proyecto surgido en la Universidad Nacional de La Matanza (UNLaM), uniendo tecnología e historia en primera persona para derribar barreras de comunicación.
+        </p>
+        <a routerLink="/sobre-nosotros-unlam" class="figma-unlam-link">
+          <span>Conocé nuestra historia en la UNLaM</span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+
+      <!-- Founder 1: Víctor Orué (Text Left, Photo Right) -->
+      <div class="row align-items-center g-4 g-lg-5 figma-founder-row reveal-on-scroll">
+        <div class="col-12 col-lg-7 text-center text-lg-start order-2 order-lg-1">
+          <h3 class="figma-founder-name mb-2">{{ founders[0].name }}</h3>
+          <p class="figma-founder-role mb-3">{{ founders[0].role }}</p>
+          <p class="figma-founder-bio mb-3">{{ founders[0].bio }}</p>
+          <a
+            *ngIf="founders[0].linkedin"
+            [href]="founders[0].linkedin"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="figma-founder-linkedin"
+            [attr.aria-label]="'LinkedIn de ' + founders[0].name"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
+            </svg>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+        <div class="col-12 col-lg-5 d-flex justify-content-center order-1 order-lg-2">
+          <div class="figma-founder-circle">
+            <img
+              [src]="founders[0].image"
+              [alt]="founders[0].name"
+              width="380"
+              height="285"
+              loading="lazy"
+              decoding="async"
+              class="figma-founder-cutout figma-founder-cutout-victor"
+            />
+          </div>
+        </div>
+      </div>
+
+      <!-- Founder 2: Juan Guerrero Aguilar (Photo Left, Text Right) -->
+      <div class="row align-items-center g-4 g-lg-5 figma-founder-row mt-4 reveal-on-scroll">
+        <div class="col-12 col-lg-5 d-flex justify-content-center">
+          <div class="figma-founder-circle">
+            <img
+              [src]="founders[1].image"
+              [alt]="founders[1].name"
+              width="310"
+              height="413"
+              loading="lazy"
+              decoding="async"
+              class="figma-founder-cutout figma-founder-cutout-juan"
+            />
+          </div>
+        </div>
+        <div class="col-12 col-lg-7 text-center text-lg-end">
+          <h3 class="figma-founder-name mb-2">{{ founders[1].name }}</h3>
+          <p class="figma-founder-role mb-3">{{ founders[1].role }}</p>
+          <p class="figma-founder-bio ms-lg-auto mb-3">{{ founders[1].bio }}</p>
+          <a
+            *ngIf="founders[1].linkedin"
+            [href]="founders[1].linkedin"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="figma-founder-linkedin"
+            [attr.aria-label]="'LinkedIn de ' + founders[1].name"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+              <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
+            </svg>
+            <span>LinkedIn</span>
           </a>
         </div>
       </div>
@@ -181,317 +543,70 @@
   </section>
 
   <!-- =====================================================================
-       COMUSEÑAS EN ACCIÓN (VIDEO DEMOSTRATIVO INTEGRADO CON SERENIDAD)
+       8. PREGUNTAS FRECUENTES (Figma Desktop - 8: #FFFDF6)
        ===================================================================== -->
-  <section id="demostracion" class="py-5 text-center">
-    <div class="container">
-      <h2 class="font-headline-lg mb-3 text-brand-deep">Comuseñas en acción</h2>
-      <p class="font-body-lg text-on-surface-variant mb-4 mx-auto" style="max-width: 600px;">
-        Mirá en menos de un minuto cómo funciona la app desde adentro en celulares y tablets.
-      </p>
+  <section id="faq" class="figma-sec-faq">
+    <div class="container figma-container">
+      <h2 class="figma-section-title text-center mb-5 reveal-on-scroll">Preguntas Frecuentes</h2>
 
       <div class="row justify-content-center">
-        <div class="col-12 reveal-scale" [ngClass]="isMobile ? 'col-md-7 col-lg-5 col-xl-4' : 'col-lg-9 col-xl-8'">
-          <div class="calm-video-frame position-relative">
-            <div
-              class="video-canvas position-relative overflow-hidden"
-              [style.aspect-ratio]="isMobile ? '9/16' : '16/9'"
-            >
-              <video
-                #presentationVideo
-                class="w-100 h-100 object-fit-cover d-block"
-                [poster]="isMobile ? 'assets/video_poster_mobile.webp' : 'assets/video_poster.webp'"
-                preload="none"
-                [muted]="true"
-                loop
-                playsinline
-                (play)="isVideoPlaying = true"
-                (pause)="onVideoPause()"
-              >
-                <source *ngIf="shouldLoadVideo" [src]="isMobile ? 'assets/video_presentacion_mobile.mp4' : 'assets/video_presentacion.mp4'" type="video/mp4" />
-              </video>
-
-              <button
-                type="button"
-                class="video-sound-pill"
-                (click)="toggleMuteVideo(presentationVideo)"
-                [attr.aria-label]="isVideoMuted ? 'Activar sonido' : 'Silenciar'"
-              >
-                <span class="material-symbols-outlined" aria-hidden="true">
-                  {{ isVideoMuted ? 'volume_off' : 'volume_up' }}
-                </span>
-                <span class="small fw-bold">{{ isVideoMuted ? 'Activar sonido' : 'Silenciar' }}</span>
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       ESPACIO INVITADO · MINI-DEMO INTERACTIVA CON CÁMARA (NO INVASIVO)
-       ===================================================================== -->
-  <section id="probar-demo" class="py-5" style="scroll-margin-top: 84px;">
-    <div class="container">
-      <div class="text-center mb-4 reveal-on-scroll">
-        <h2 class="font-headline-lg mb-2 text-brand-deep">Probá tus primeras vocales en LSA</h2>
-        <p class="font-body-lg text-on-surface-variant mx-auto mb-0" style="max-width: 620px;">
-          Si querés experimentar cómo reconoce las señas nuestra IA, podés practicar las vocales acá mismo de forma 100% privada en tu navegador.
-        </p>
-      </div>
-
-      <div class="row justify-content-center">
-        <div class="col-12 col-xl-11 reveal-scale">
-          <app-sign-demo></app-sign-demo>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       CÓMO FUNCIONA (3 PASOS CIRCULARES AIREADOS DE 4ce3c65)
-       ===================================================================== -->
-  <section id="como-funciona" class="py-5 text-center">
-    <div class="container">
-      <h2 class="font-headline-lg mb-3 text-brand-deep">¿Cómo empezar?</h2>
-      <p class="font-body-lg text-on-surface-variant mb-5 mx-auto" style="max-width: 580px;">
-        Tres pasos sencillos para comenzar a aprender y comunicarse en familia.
-      </p>
-
-      <div class="row row-cols-1 row-cols-md-3 g-5">
-        <div class="col reveal-on-scroll">
-          <div class="step-circle-calm mx-auto mb-4">
-            <span class="material-symbols-outlined fs-2 text-brand-deep" aria-hidden="true">download</span>
-            <span class="step-number-badge">1</span>
-          </div>
-          <h3 class="font-title-md mb-2 text-brand-deep">Descargá la App</h3>
-          <p class="small text-on-surface-variant mx-auto mb-0" style="max-width: 240px;">
-            Disponible de forma gratuita en Google Play para celulares y tablets Android.
-          </p>
-        </div>
-
-        <div class="col reveal-on-scroll delay-100">
-          <div class="step-circle-calm mx-auto mb-4">
-            <span class="material-symbols-outlined fs-2 text-brand-deep" aria-hidden="true">play_circle</span>
-            <span class="step-number-badge">2</span>
-          </div>
-          <h3 class="font-title-md mb-2 text-brand-deep">Empezá al instante</h3>
-          <p class="small text-on-surface-variant mx-auto mb-0" style="max-width: 250px;">
-            Abrí la app y practicá señas frente a la cámara desde el primer momento, sin registro obligatorio.
-          </p>
-        </div>
-
-        <div class="col reveal-on-scroll delay-200">
-          <div class="step-circle-calm mx-auto mb-4">
-            <span class="material-symbols-outlined fs-2 text-brand-deep" aria-hidden="true">emoji_events</span>
-            <span class="step-number-badge">3</span>
-          </div>
-          <h3 class="font-title-md mb-2 text-brand-deep">Acompañá el progreso</h3>
-          <p class="small text-on-surface-variant mx-auto mb-0" style="max-width: 250px;">
-            Personalizá el perfil, guardá logros y vinculate por QR con docentes o especialistas.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       EN LOS MEDIOS (MARQUEE LIMPIO DE 4ce3c65)
-       ===================================================================== -->
-  <section id="prensa" class="py-5 text-center calm-band-tint">
-    <div class="container">
-      <h2 class="font-headline-lg mb-3 text-brand-deep">Comuseñas en los Medios</h2>
-      <p class="font-body-lg text-on-surface-variant mb-5 mx-auto" style="max-width: 600px;">
-        Medios nacionales y universidades destacaron nuestro impacto en la inclusión y la educación.
-      </p>
-
-      <div class="marquee-container">
-        <div class="marquee-content">
-          <div *ngFor="let item of pressItems" class="marquee-item">
-            <a
-              [href]="item.url"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="press-card d-flex align-items-center justify-content-center text-decoration-none"
-              [title]="item.title"
-              [attr.aria-label]="item.title"
-            >
-              <img
-                *ngIf="item.logo"
-                [src]="item.logo"
-                [alt]="item.name"
-                loading="lazy"
-                decoding="async"
-                class="img-fluid press-logo"
-                [class.press-logo-compact]="item.compact"
-              />
-              <span *ngIf="item.textLogo" class="press-text-logo">{{ item.textLogo }}</span>
-            </a>
-          </div>
-
-          <div *ngFor="let item of pressItems" class="marquee-item" aria-hidden="true">
-            <a
-              [href]="item.url"
-              target="_blank"
-              rel="noopener noreferrer"
-              tabindex="-1"
-              class="press-card d-flex align-items-center justify-content-center text-decoration-none"
-            >
-              <img
-                *ngIf="item.logo"
-                [src]="item.logo"
-                alt=""
-                loading="lazy"
-                decoding="async"
-                class="img-fluid press-logo"
-                [class.press-logo-compact]="item.compact"
-              />
-              <span *ngIf="item.textLogo" class="press-text-logo">{{ item.textLogo }}</span>
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       TESTIMONIOS (TARJETAS CON COMILLAS SUAVES DE 4ce3c65)
-       ===================================================================== -->
-  <section id="testimonios" class="py-5 text-center">
-    <div class="container">
-      <h2 class="font-headline-lg mb-5 text-brand-deep">Lo que dicen las familias y especialistas</h2>
-
-      <div class="row row-cols-1 row-cols-md-2 g-4 text-start">
-        <div class="col reveal-left">
-          <blockquote class="glass-card position-relative p-4 h-100 bg-white mb-0">
-            <span class="material-symbols-outlined position-absolute quote-watermark" aria-hidden="true">format_quote</span>
-            <p class="font-body-md fst-italic text-ink mb-4 position-relative z-1 mt-4">
-              "Comuseñas ha transformado la forma en que mi hija aprende. Es increíble verla tan emocionada por conocer nuevas palabras. La interfaz es súper amigable."
-            </p>
-            <footer class="d-flex align-items-center gap-3">
-              <div class="avatar-monogram">M</div>
-              <div>
-                <div class="font-label-bold text-brand-deep">María Fernández</div>
-                <div class="small text-on-surface-variant">Madre de Sofía (6 años)</div>
-              </div>
-            </footer>
-          </blockquote>
-        </div>
-
-        <div class="col reveal-right">
-          <blockquote class="glass-card position-relative p-4 h-100 bg-white mb-0">
-            <span class="material-symbols-outlined position-absolute quote-watermark" aria-hidden="true">format_quote</span>
-            <p class="font-body-md fst-italic text-ink mb-4 position-relative z-1 mt-4">
-              "Como educadora especial, recomiendo Comuseñas como una excelente herramienta de apoyo. El diseño pedagógico de los juegos es acertado y muy motivador."
-            </p>
-            <footer class="d-flex align-items-center gap-3">
-              <div class="avatar-monogram avatar-monogram-alt">L</div>
-              <div>
-                <div class="font-label-bold text-brand-deep">Lic. Laura Gómez</div>
-                <div class="small text-on-surface-variant">Educadora Especial</div>
-              </div>
-            </footer>
-          </blockquote>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       HISTORIA UNLaM · CO-CREADORES
-       ===================================================================== -->
-  <section id="fundadores" class="py-5">
-    <div class="container">
-      <div class="text-center mb-5 reveal-on-scroll">
-        <h2 class="font-headline-lg mb-3 text-brand-deep">Quiénes creamos Comuseñas</h2>
-        <p class="font-body-lg text-on-surface-variant mx-auto mb-2" style="max-width: 620px;">
-          Un proyecto nacido en la Universidad Nacional de La Matanza (UNLaM), uniendo ingeniería e historia en primera persona para derribar barreras de comunicación.
-        </p>
-        <a routerLink="/sobre-nosotros-unlam" class="btn-calm-link justify-content-center">
-          <span>Conocer nuestra historia en UNLaM</span>
-          <span class="material-symbols-outlined" style="font-size: 18px;" aria-hidden="true">arrow_forward</span>
-        </a>
-      </div>
-
-      <div class="row g-4 justify-content-center">
-        <div *ngFor="let founder of founders" class="col-12 col-md-6 col-lg-5" style="max-width: 420px;">
-          <article class="glass-card bg-white h-100 p-4 d-flex flex-column text-center reveal-scale">
-            <img
-              [src]="founder.image"
-              [alt]="founder.name"
-              width="104"
-              height="104"
-              loading="lazy"
-              decoding="async"
-              class="founder-avatar-round mx-auto mb-3"
-            />
-            <h3 class="font-title-md text-brand-deep mb-1">{{ founder.name }}</h3>
-            <p class="small fw-bold text-brand-primary mb-3">{{ founder.role }}</p>
-            <p class="small text-on-surface-variant mb-4 flex-grow-1">{{ founder.bio }}</p>
-            <div class="pt-3 border-top d-flex justify-content-center">
-              <a
-                *ngIf="founder.linkedin"
-                [href]="founder.linkedin"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn-founder-social"
-                [attr.aria-label]="'LinkedIn de ' + founder.name"
-              >
-                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
-                  <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
-                </svg>
-              </a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- =====================================================================
-       PREGUNTAS FRECUENTES (SECCIÓN BLANCA LIMPIA DE 4ce3c65)
-       ===================================================================== -->
-  <section id="faq" class="py-5 bg-white">
-    <div class="container">
-      <h2 class="font-headline-lg mb-5 text-center text-brand-deep">Preguntas Frecuentes</h2>
-      <div class="row justify-content-center">
-        <div class="col-12 col-lg-8">
+        <div class="col-12 col-lg-9 col-xl-8">
           <div class="accordion" id="faqAccordion">
-            <div class="accordion-item calm-faq-item mb-3">
+            <div class="accordion-item figma-faq-item mb-3">
               <h3 class="accordion-header" id="headingOne">
-                <button class="accordion-button collapsed calm-faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                <button
+                  class="accordion-button collapsed figma-faq-btn"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseOne"
+                  aria-expanded="false"
+                  aria-controls="collapseOne"
+                >
                   ¿Comuseñas funciona como un traductor automático de LSA?
                 </button>
               </h3>
               <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
-                <div class="accordion-body text-on-surface-variant small pt-0">
+                <div class="accordion-body figma-faq-body">
                   Funciona como una plataforma educativa avanzada con validación por inteligencia artificial. Corrige tus señas mediante la cámara para asegurar que tu aprendizaje sea técnicamente correcto, complementando la necesidad de un intérprete o diccionario LSA dinámico.
                 </div>
               </div>
             </div>
 
-            <div class="accordion-item calm-faq-item mb-3">
+            <div class="accordion-item figma-faq-item mb-3">
               <h3 class="accordion-header" id="headingTwo">
-                <button class="accordion-button collapsed calm-faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                <button
+                  class="accordion-button collapsed figma-faq-btn"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseTwo"
+                  aria-expanded="false"
+                  aria-controls="collapseTwo"
+                >
                   ¿Para quién está recomendada la aplicación?
                 </button>
               </h3>
               <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
-                <div class="accordion-body text-on-surface-variant small pt-0">
+                <div class="accordion-body figma-faq-body">
                   Es una herramienta clave para escuelas, familias con integrantes con hipoacusia o pérdida auditiva bilateral, y cualquier persona en Argentina que busque una base sólida de comunicación inclusiva.
                 </div>
               </div>
             </div>
 
-            <div class="accordion-item calm-faq-item">
+            <div class="accordion-item figma-faq-item">
               <h3 class="accordion-header" id="headingThree">
-                <button class="accordion-button collapsed calm-faq-btn" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                <button
+                  class="accordion-button collapsed figma-faq-btn"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#collapseThree"
+                  aria-expanded="false"
+                  aria-controls="collapseThree"
+                >
                   ¿La app requiere conocimientos previos de señas?
                 </button>
               </h3>
               <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
-                <div class="accordion-body text-on-surface-variant small pt-0">
+                <div class="accordion-body figma-faq-body">
                   No. La estructura pedagógica te acompaña desde las vocales y el abecedario dactilológico hasta palabras y rutinas cotidianas con soporte de IA.
                 </div>
               </div>
@@ -503,69 +618,70 @@
   </section>
 
   <!-- =====================================================================
-       CTA FINAL SERENO (4ce3c65 GLASS CARD + QR ANDROID + AVISO iOS)
+       9. CTA FINAL + QR + LISTA DE ESPERA iOS (Figma Desktop - 9: #FFFDF6 → #7584F2)
        ===================================================================== -->
-  <section class="py-5 mb-4">
-    <div class="container">
-      <div class="glass-card calm-cta-box mx-auto p-4 p-md-5 reveal-scale">
+  <section class="figma-sec-cta">
+    <div class="container figma-container">
+      <div class="figma-cta-card mx-auto reveal-scale">
         <div class="row g-4 align-items-center">
           <div class="col-12 col-lg-8 text-center text-lg-start">
-            <h2 class="font-headline-lg mb-2 text-brand-deep">Comenzá tu aventura hoy</h2>
-            <p class="font-body-md text-on-surface-variant mb-4" style="max-width: 520px;">
+            <h2 class="figma-cta-title mb-3">Comenzá tu aventura hoy</h2>
+            <p class="figma-cta-desc mb-4">
               Sumate a cientos de familias, escuelas y especialistas que ya están aprendiendo Lengua de Señas Argentina con Comuseñas.
             </p>
+
             <div class="d-flex flex-column flex-sm-row justify-content-center justify-content-lg-start gap-3">
               <a
                 target="_blank"
                 rel="noopener noreferrer"
                 href="https://play.google.com/store/apps/details?id=com.ars.comusenias&hl=es_AR"
-                class="btn-calm-primary"
+                class="figma-btn-cta-green"
               >
-                <span class="material-symbols-outlined fs-4" aria-hidden="true">shop</span>
-                <span class="text-start lh-sm">
-                  <span class="d-block text-uppercase" style="font-size: 9px; opacity: 0.88;">Disponible gratis en</span>
-                  <span class="fs-6 fw-bold">Google Play</span>
-                </span>
+                <span class="material-symbols-outlined" aria-hidden="true">shop</span>
+                <span>Descargar en Google Play</span>
               </a>
-              <a routerLink="/contacto" class="btn-calm-outline">
-                <span>Hablar con el equipo</span>
+
+              <a routerLink="/contacto" class="figma-btn-cta-cream">
+                Hablar con el equipo
               </a>
             </div>
           </div>
 
-          <div class="col-lg-4 d-none d-lg-flex justify-content-center">
-            <div class="calm-qr-card text-center">
+          <!-- QR Android Box -->
+          <div class="col-12 col-lg-4 d-flex justify-content-center justify-content-lg-end">
+            <div class="figma-qr-card text-center">
               <img
                 src="assets/qr-playstore.svg"
                 alt="Código QR para descargar Comuseñas gratis en Google Play Android"
-                width="124"
-                height="124"
+                width="148"
+                height="148"
                 loading="lazy"
                 class="d-block mx-auto mb-2"
               />
-              <div class="small fw-bold text-ink">Escaneá con tu Android</div>
-              <div class="text-on-surface-variant" style="font-size: 0.74rem;">Descarga directa</div>
+              <div class="figma-qr-title">Escaneá con tu Android</div>
+              <div class="figma-qr-sub">Descarga directa</div>
             </div>
           </div>
         </div>
 
-        <!-- Gentle iOS Waitlist -->
-        <div id="ios" class="calm-ios-strip mt-4 pt-4" style="scroll-margin-top: 100px;">
+        <!-- iOS Waitlist Strip -->
+        <div id="ios" class="figma-ios-strip" style="scroll-margin-top: 100px;">
           <div class="row g-3 align-items-center">
             <div class="col-12 col-lg-5 text-center text-lg-start">
-              <div class="d-inline-flex align-items-center gap-2 text-brand-deep fw-bold mb-1">
-                <span class="material-symbols-outlined" style="font-size: 19px;" aria-hidden="true">phone_iphone</span>
+              <div class="figma-ios-heading mb-1">
+                <span class="material-symbols-outlined" aria-hidden="true">smartphone</span>
                 <span>¿Usás iPhone o iPad?</span>
               </div>
-              <p class="small text-on-surface-variant mb-0">
+              <p class="figma-ios-desc mb-0">
                 Dejanos tu mail y te avisamos apenas lancemos la versión para iOS.
               </p>
             </div>
+
             <div class="col-12 col-lg-7">
               <form
                 *ngIf="iosStatus !== 'success'"
                 (submit)="submitIosWaitlist($event, iosEmailInput)"
-                class="d-flex flex-column flex-sm-row gap-2"
+                class="d-flex flex-column flex-sm-row gap-2 align-items-stretch"
                 novalidate
               >
                 <label for="iosWaitlistEmail" class="visually-hidden">Correo electrónico para aviso de iOS</label>
@@ -573,22 +689,28 @@
                   #iosEmailInput
                   id="iosWaitlistEmail"
                   type="email"
-                  class="calm-ios-input flex-grow-1"
-                  placeholder="tu-correo&#64;ejemplo.com"
+                  class="figma-ios-input flex-grow-1"
+                  placeholder="tu-correo&#64;ejemplo.com.ar"
                   autocomplete="email"
                   required
                   [disabled]="iosStatus === 'submitting'"
                 />
                 <button
                   type="submit"
-                  class="btn-calm-ios flex-shrink-0"
+                  class="figma-btn-ios flex-shrink-0"
                   [disabled]="iosStatus === 'submitting'"
                 >
                   {{ iosStatus === 'submitting' ? 'Enviando...' : 'Avisarme' }}
                 </button>
               </form>
 
-              <div *ngIf="iosFeedback" class="calm-ios-feedback mt-2" [class.is-success]="iosStatus === 'success'" [class.is-error]="iosStatus === 'error'" role="status">
+              <div
+                *ngIf="iosFeedback"
+                class="figma-ios-feedback mt-2"
+                [class.is-success]="iosStatus === 'success'"
+                [class.is-error]="iosStatus === 'error'"
+                role="status"
+              >
                 <span class="material-symbols-outlined" style="font-size: 18px;" aria-hidden="true">
                   {{ iosStatus === 'success' ? 'check_circle' : 'error' }}
                 </span>
@@ -597,17 +719,29 @@
             </div>
           </div>
         </div>
-
-        <div class="mt-4 pt-3 border-top d-flex flex-column flex-sm-row align-items-center justify-content-center gap-3 text-center">
-          <span class="small text-on-surface-variant">
-            Comuseñas es 100% gratuita. Ayudanos a mantener los servidores y sumar nuevas señas:
-          </span>
-          <button type="button" (click)="openSupportModal()" class="btn-calm-support flex-shrink-0">
-            <span class="material-symbols-outlined" style="font-size: 16px;" aria-hidden="true">volunteer_activism</span>
-            <span>Ayudanos</span>
-          </button>
-        </div>
       </div>
+    </div>
+  </section>
+
+  <!-- =====================================================================
+       10. AYUDANOS A SEGUIR CRECIENDO (Figma Desktop - 10 top: radial #7685F2 → #CFD1DD)
+       ===================================================================== -->
+  <section class="figma-sec-support text-center">
+    <div class="container figma-container reveal-on-scroll">
+      <h2 class="figma-support-title mb-3">
+        Ayudanos a seguir<br />creciendo
+      </h2>
+      <p class="figma-support-desc mx-auto mb-4">
+        Comuseñas es 100% gratuita. Tu aporte nos ayuda a mantener los servidores y sumar nuevas señas de LSA.
+      </p>
+      <button
+        type="button"
+        class="figma-support-heart-btn"
+        (click)="openSupportModal()"
+        aria-label="Ayudanos a mantener Comuseñas gratuita"
+      >
+        <span class="material-symbols-outlined" aria-hidden="true">volunteer_activism</span>
+      </button>
     </div>
   </section>
 

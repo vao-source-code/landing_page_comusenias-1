@@ -4,12 +4,6 @@ import { SupportModalService } from 'src/app/services/support-modal.service';
 import { FirebaseService } from 'src/app/services/firebase.service';
 import { SignDemoComponent } from 'src/app/shared/sign-demo/sign-demo.component';
 
-export interface HeroVowel {
-  id: string;
-  label: string;
-  medal: string;
-}
-
 export interface Founder {
   name: string;
   role: string;
@@ -36,64 +30,31 @@ export class LandingPageComponent implements OnInit, AfterViewInit, OnDestroy {
   @ViewChild('presentationVideo') presentationVideoRef?: ElementRef<HTMLVideoElement>;
   @ViewChild(SignDemoComponent) signDemoComponent?: SignDemoComponent;
 
-  public readonly heroVowels: HeroVowel[] = [
-    { id: 'A', label: 'Vocal A', medal: 'assets/vocales/letra_a_preview.png' },
-    { id: 'E', label: 'Vocal E', medal: 'assets/vocales/letra_e_preview.png' },
-    { id: 'I', label: 'Vocal I', medal: 'assets/vocales/letra_i_preview.png' },
-    { id: 'O', label: 'Vocal O', medal: 'assets/vocales/letra_o_preview.png' },
-    { id: 'U', label: 'Vocal U', medal: 'assets/vocales/letra_u_preview.png' }
-  ];
-  public activeHeroVowel = 'A';
-
   private observer?: IntersectionObserver;
   private videoObserver?: IntersectionObserver;
   private videoPreloadObserver?: IntersectionObserver;
-  private resizeListener?: () => void;
-  private telemetryInterval?: ReturnType<typeof setInterval>;
-  private typingTimeout?: ReturnType<typeof setTimeout>;
 
   public isVideoPlaying = false;
   public isVideoMuted = true;
   public shouldLoadVideo = false;
-  public isMobile = false;
 
   // iOS Waitlist state (lazy-loads Firebase only on submit)
   public iosStatus: 'idle' | 'submitting' | 'success' | 'error' = 'idle';
   public iosFeedback = '';
 
-  // Typewriter state for Hero H1
-  private readonly fullLine1 = 'Aprendé Lengua de Señas';
-  private readonly fullLine2 = 'jugando';
-  public typedLine1 = '';
-  public typedLine2 = '';
-  public typingStage: 'line1' | 'line2' | 'done' = 'line1';
-
-  // Live friendly game celebration messages on Hero badge
-  public readonly telemetryStates: string[] = [
-    '¡Muy bien! Hiciste la seña',
-    '¡Ganaste +30 XP jugando!',
-    '¡Nivel superado con 3 estrellas!',
-    'Tu cámara te guía en vivo'
-  ];
-  public telemetryIndex = 0;
-
-  public get currentTelemetryLabel(): string {
-    return this.telemetryStates[this.telemetryIndex];
-  }
-
   public readonly founders: Founder[] = [
     {
-      name: 'Víctor Orue',
-      role: 'Co-fundador & Ingeniero de Software',
-      bio: 'Co-creador y arquitecto técnico de Comuseñas: transforma la visión del proyecto en la app, la IA de reconocimiento de señas y toda la tecnología que la hace realidad.',
-      image: 'assets/fundadores/victor_orue.webp',
+      name: 'Víctor Orué',
+      role: 'Fundador & Ingeniero de Software',
+      bio: 'Fundador de Comuseñas: impulsa el desarrollo técnico de la app y la IA de reconocimiento de señas para hacer más accesible el aprendizaje de la LSA.',
+      image: 'assets/figma/fundadores/victor_cutout.webp',
       linkedin: 'https://www.linkedin.com/in/victor-andrian-orue/'
     },
     {
       name: 'Juan Guerrero Aguilar',
-      role: 'Co-fundador & Impulsor del Proyecto',
-      bio: 'Co-creador e inspirador de Comuseñas a partir de su vivencia con hipoacusia profunda bilateral, transformando barreras de comunicación en tecnología inclusiva.',
-      image: 'assets/fundadores/juan_guerrero.webp',
+      role: 'Fundador & Impulsor del Proyecto',
+      bio: 'Inspirador de Comuseñas a partir de su vivencia con hipoacusia profunda bilateral, transformando barreras de comunicación en tecnología inclusiva.',
+      image: 'assets/figma/fundadores/juan_cutout.webp',
       linkedin: 'https://www.linkedin.com/in/juan-matias-guerrero-aguilar-a8b389184/'
     }
   ];
@@ -185,19 +146,6 @@ export class LandingPageComponent implements OnInit, AfterViewInit, OnDestroy {
     }
   }
 
-  public startHeroQuickPlay(): void {
-    this.activeHeroVowel = 'A';
-    this.signDemoComponent?.selectSignById('A');
-    this.signDemoComponent?.startCameraDemo();
-    this.scrollToInteractiveDemo();
-  }
-
-  public playVowelFromHero(vowelId: string): void {
-    this.activeHeroVowel = vowelId;
-    this.signDemoComponent?.selectSignById(vowelId);
-    this.scrollToInteractiveDemo();
-  }
-
   public scrollToInteractiveDemo(): void {
     if (typeof document === 'undefined') {
       return;
@@ -208,11 +156,7 @@ export class LandingPageComponent implements OnInit, AfterViewInit, OnDestroy {
     }
   }
 
-  ngOnInit(): void {
-    this.setupResponsiveListener();
-    this.startHeroTypewriter();
-    this.startTelemetryCycle();
-  }
+  ngOnInit(): void {}
 
   ngAfterViewInit(): void {
     this.setupScrollAnimations();
@@ -241,24 +185,9 @@ export class LandingPageComponent implements OnInit, AfterViewInit, OnDestroy {
   }
 
   ngOnDestroy(): void {
-    if (this.observer) {
-      this.observer.disconnect();
-    }
-    if (this.videoObserver) {
-      this.videoObserver.disconnect();
-    }
-    if (this.videoPreloadObserver) {
-      this.videoPreloadObserver.disconnect();
-    }
-    if (this.resizeListener && typeof window !== 'undefined') {
-      window.removeEventListener('resize', this.resizeListener);
-    }
-    if (this.telemetryInterval) {
-      clearInterval(this.telemetryInterval);
-    }
-    if (this.typingTimeout) {
-      clearTimeout(this.typingTimeout);
-    }
+    this.observer?.disconnect();
+    this.videoObserver?.disconnect();
+    this.videoPreloadObserver?.disconnect();
   }
 
   public playVideo(videoElement: HTMLVideoElement): void {
@@ -266,6 +195,24 @@ export class LandingPageComponent implements OnInit, AfterViewInit, OnDestroy {
     videoElement.play().catch(() => {
       this.isVideoPlaying = false;
     });
+  }
+
+  public togglePlayVideo(videoElement: HTMLVideoElement): void {
+    if (!this.shouldLoadVideo) {
+      this.shouldLoadVideo = true;
+      setTimeout(() => {
+        videoElement.load();
+        this.playVideo(videoElement);
+      }, 0);
+      return;
+    }
+
+    if (videoElement.paused) {
+      this.playVideo(videoElement);
+    } else {
+      videoElement.pause();
+      this.isVideoPlaying = false;
+    }
   }
 
   public toggleMuteVideo(videoElement: HTMLVideoElement): void {
@@ -300,7 +247,7 @@ export class LandingPageComponent implements OnInit, AfterViewInit, OnDestroy {
           }
         });
       },
-      { rootMargin: '260px 0px' }
+      { rootMargin: '280px 0px' }
     );
     this.videoPreloadObserver.observe(videoEl);
 
@@ -329,74 +276,10 @@ export class LandingPageComponent implements OnInit, AfterViewInit, OnDestroy {
           }
         });
       },
-      { threshold: 0.35 }
+      { threshold: 0.3 }
     );
 
     this.videoObserver.observe(videoEl);
-  }
-
-  private startTelemetryCycle(): void {
-    if (typeof window === 'undefined') {
-      return;
-    }
-    this.telemetryInterval = setInterval(() => {
-      this.telemetryIndex = (this.telemetryIndex + 1) % this.telemetryStates.length;
-    }, 2600);
-  }
-
-  private startHeroTypewriter(): void {
-    if (typeof window === 'undefined') {
-      this.typedLine1 = this.fullLine1;
-      this.typedLine2 = this.fullLine2;
-      this.typingStage = 'done';
-      return;
-    }
-
-    const prefersReduced = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
-    if (prefersReduced) {
-      this.typedLine1 = this.fullLine1;
-      this.typedLine2 = this.fullLine2;
-      this.typingStage = 'done';
-      return;
-    }
-
-    let i = 0;
-    const typeLine1 = () => {
-      if (i <= this.fullLine1.length) {
-        this.typedLine1 = this.fullLine1.slice(0, i);
-        i++;
-        this.typingTimeout = setTimeout(typeLine1, 44);
-      } else {
-        this.typingStage = 'line2';
-        let j = 0;
-        const typeLine2 = () => {
-          if (j <= this.fullLine2.length) {
-            this.typedLine2 = this.fullLine2.slice(0, j);
-            j++;
-            this.typingTimeout = setTimeout(typeLine2, 58);
-          } else {
-            this.typingStage = 'done';
-          }
-        };
-        this.typingTimeout = setTimeout(typeLine2, 95);
-      }
-    };
-
-    this.typingTimeout = setTimeout(typeLine1, 140);
-  }
-
-  private setupResponsiveListener(): void {
-    if (typeof window === 'undefined') {
-      return;
-    }
-    this.isMobile = window.innerWidth <= 768;
-    this.resizeListener = () => {
-      const currentMobile = window.innerWidth <= 768;
-      if (currentMobile !== this.isMobile) {
-        this.isMobile = currentMobile;
-      }
-    };
-    window.addEventListener('resize', this.resizeListener, { passive: true });
   }
 
   private setupScrollAnimations(): void {

@@ -16,6 +16,7 @@ import { EspecialistasFamiliasComponent } from './pages/especialistas-familias/e
 import { SobreNosotrosUnlamComponent } from './pages/sobre-nosotros-unlam/sobre-nosotros-unlam.component';
 import { LinksComponent } from './pages/links/links.component';
 import { AyudanosComponent } from './pages/ayudanos/ayudanos.component';
+import { AbecedarioLsaComponent } from './pages/abecedario-lsa/abecedario-lsa.component';
 
 @NgModule({
   declarations: [
@@ -30,7 +31,8 @@ import { AyudanosComponent } from './pages/ayudanos/ayudanos.component';
     EspecialistasFamiliasComponent,
     SobreNosotrosUnlamComponent,
     LinksComponent,
-    AyudanosComponent
+    AyudanosComponent,
+    AbecedarioLsaComponent
   ],
   imports: [
     AppRoutingModule,

@@ -1,427 +1,1179 @@
-/* Comuseñas — Equilibrio sereno de 4ce3c65 + Paleta oficial de la App (#7584F2 + Lato) */
-
-.calm-main {
-  color: var(--color-ink);
-}
-
-/* Hero Portrait (4ce3c65 luminous gentle frame) */
-.hero-portrait-frame {
+.figma-landing {
   width: 100%;
-  max-width: 430px;
-  aspect-ratio: 1 / 1;
-  border-radius: 2rem;
-  overflow: hidden;
-  background: linear-gradient(160deg, #ffffff 0%, #f3f6ff 100%);
-  border: 1px solid rgba(117, 132, 242, 0.16);
-  box-shadow: 0 18px 40px -22px rgba(82, 98, 214, 0.28);
-  z-index: 1;
+  overflow-x: clip;
 }
 
-.hero-soft-blob {
+.figma-container {
+  max-width: 1200px;
+}
+
+.figma-section-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+  color: #252525;
+}
+
+.figma-section-subtitle {
+  font-family: var(--font-sans);
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  line-height: 1.55;
+  color: #252525;
+  max-width: 760px;
+}
+
+.figma-icon-square {
+  width: 64px;
+  height: 58px;
+  border-radius: 11px;
+  background: #d0d5f7;
+  border: 1.5px solid #7584f2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #7584f2;
+}
+
+.figma-icon-square .material-symbols-outlined {
+  font-size: 32px;
+}
+
+.figma-sec-hero {
+  background: linear-gradient(180deg, #fffdf6 0%, #fffdf6 14%, #b0b9f8 100%);
+  padding: 18px 0 0;
+  display: flex;
+  align-items: flex-start;
+}
+
+.hero-copy-col {
+  padding-top: 26px;
+  padding-bottom: 48px;
+}
+
+.figma-hero-title {
+  font-family: var(--font-hero);
+  font-weight: 700;
+  font-size: clamp(2.45rem, 4.7vw, 3.85rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: #252525;
+}
+
+.figma-hero-subtitle {
+  font-family: var(--font-sans);
+  font-size: clamp(1.04rem, 1.45vw, 1.25rem);
+  line-height: 1.58;
+  color: #252525;
+  max-width: 560px;
+}
+
+.figma-btn-hero-green {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-width: 245px;
+  min-height: 76px;
+  padding: 14px 24px;
+  border-radius: 14px;
+  background: #55c27f;
+  color: #fffdf6;
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 12px 26px rgba(85, 194, 127, 0.3);
+  transition: background-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+}
+
+.figma-btn-hero-green:hover {
+  background: #43ad6c;
+  color: #fffdf6;
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px rgba(67, 173, 108, 0.35);
+}
+
+.figma-btn-hero-icon {
+  font-size: 38px;
+}
+
+.figma-btn-hero-cream {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 245px;
+  min-height: 76px;
+  padding: 14px 24px;
+  border-radius: 14px;
+  background: #fffdf6;
+  color: #565acc;
+  border: 1.5px solid rgba(86, 90, 204, 0.14);
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(86, 90, 204, 0.12);
+  transition: background-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+}
+
+.figma-btn-hero-cream:hover {
+  background: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(86, 90, 204, 0.18);
+}
+
+.hero-visual-col {
+  min-height: 460px;
+  align-items: flex-end;
+}
+
+.hero-deco-ring {
   position: absolute;
-  top: -18px;
-  right: 8%;
-  width: 170px;
-  height: 170px;
-  border-radius: 50%;
-  background: radial-gradient(circle, rgba(242, 208, 92, 0.42) 0%, rgba(210, 177, 255, 0.32) 100%);
-  filter: blur(36px);
+  width: 540px;
+  max-width: none;
+  height: auto;
+  right: -110px;
+  bottom: -100px;
+  opacity: 0.92;
   pointer-events: none;
   z-index: 0;
 }
 
-/* Calm Official App Buttons */
-.btn-calm-primary {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.65rem;
-  min-height: 50px;
-  padding: 0.65rem 1.35rem;
-  border-radius: 0.85rem;
-  background-color: var(--color-primary);
-  color: #ffffff;
-  font-family: var(--font-display);
-  text-decoration: none;
-  box-shadow: 0 10px 22px -10px rgba(117, 132, 242, 0.62);
-  transition: background-color 0.2s ease, transform 0.2s ease;
-}
-
-.btn-calm-primary:hover {
-  background-color: var(--color-primary-deep);
-  color: #ffffff;
-  transform: translateY(-2px);
-}
-
-.btn-calm-outline {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  min-height: 50px;
-  padding: 0.65rem 1.25rem;
-  border-radius: 0.85rem;
-  background-color: rgba(255, 255, 255, 0.88);
-  color: var(--color-primary-deep);
-  border: 1.5px solid rgba(117, 132, 242, 0.35);
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 0.94rem;
-  text-decoration: none;
-  cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
-}
-
-.btn-calm-outline:hover {
-  background-color: var(--color-primary-light);
-  border-color: var(--color-primary);
-  color: var(--color-primary-deep);
-  transform: translateY(-2px);
-}
-
-.btn-calm-support {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.42rem 0.95rem;
-  border-radius: 999px;
-  background-color: var(--color-play-yellow-soft);
-  color: var(--color-warm-amber-text);
-  border: 1px solid rgba(242, 208, 92, 0.65);
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 0.84rem;
-  cursor: pointer;
-  transition: background-color 0.2s ease, transform 0.16s ease;
-}
-
-.btn-calm-support:hover {
-  background-color: #f9ecbe;
-  transform: translateY(-1px);
-}
-
-.btn-calm-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  color: var(--color-primary-deep);
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 0.96rem;
-  text-decoration: none;
-  transition: color 0.18s ease, transform 0.18s ease;
-}
-
-.btn-calm-link:hover {
-  color: var(--color-primary);
-  transform: translateX(3px);
-}
-
-/* Feature Cards (4ce3c65 signature top accent bar in #7584f2) */
-.feature-card {
-  background-color: rgba(255, 255, 255, 0.92) !important;
+.hero-hand-img {
   position: relative;
-  overflow: hidden;
-}
-
-.feature-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
+  z-index: 1;
   width: 100%;
-  height: 4px;
-  background-color: transparent;
-  transition: background-color 0.25s ease;
+  max-width: 430px;
+  height: auto;
+  display: block;
+  margin-bottom: -14px;
+  filter: drop-shadow(0 24px 40px rgba(43, 45, 102, 0.22));
 }
 
-.feature-card:hover::before {
-  background-color: var(--color-primary);
+.figma-sec-how {
+  background: linear-gradient(180deg, #b0b9f8 0%, #d4d9fb 42%, #fffdf6 100%);
+  padding: 92px 0 80px;
 }
 
-.feature-icon {
-  font-size: 2.85rem;
-  color: var(--color-primary);
+.figma-feature-card {
+  background: #fffdf6;
+  border-radius: 34px;
+  padding: 28px 26px 32px;
+  box-shadow: 0 14px 36px rgba(86, 90, 204, 0.1);
+  border: 1px solid rgba(117, 132, 242, 0.15);
+  transition: transform 0.24s ease, box-shadow 0.24s ease;
 }
 
-/* Mucho más que un juego pillars */
-.pillar-circle {
-  width: 42px;
-  height: 42px;
+.figma-feature-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 22px 44px rgba(86, 90, 204, 0.16);
+}
+
+.figma-card-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.38rem;
+  color: #565acc;
+  line-height: 1.25;
+}
+
+.figma-card-body {
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: #252525;
+}
+
+.figma-sec-steps {
+  background: #fefcf6;
+  padding: 64px 0 110px;
+}
+
+.steps-deco-ring {
+  position: absolute;
+  width: 520px;
+  max-width: 130%;
+  height: auto;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0.9;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.figma-phone-player {
+  position: relative;
+  z-index: 1;
+  width: 300px;
+  max-width: 100%;
+  background: #171825;
+  border-radius: 44px;
+  padding: 12px;
+  box-shadow:
+    0 28px 60px rgba(43, 45, 102, 0.34),
+    0 0 0 3px #313452,
+    inset 0 0 0 1px rgba(255, 255, 255, 0.12);
+  transform: rotate(-3deg);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+}
+
+.figma-phone-player:hover {
+  transform: rotate(0deg) translateY(-4px);
+  box-shadow:
+    0 34px 68px rgba(43, 45, 102, 0.4),
+    0 0 0 3px #424670;
+}
+
+.figma-phone-notch {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 88px;
+  height: 22px;
+  border-radius: 99px;
+  background: #11121c;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.figma-phone-screen {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  border-radius: 34px;
+  overflow: hidden;
+  background: #232544;
+}
+
+.figma-phone-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  cursor: pointer;
+}
+
+.figma-video-play-overlay {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 68px;
+  height: 68px;
   border-radius: 50%;
-  background-color: var(--color-primary-fixed);
-  color: var(--color-primary-deep);
+  border: none;
+  background: rgba(117, 132, 242, 0.92);
+  color: #fffdf6;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-}
-
-/* Calm Video Frame */
-.calm-video-frame {
-  background-color: #ffffff;
-  border: 1px solid rgba(117, 132, 242, 0.2);
-  border-radius: 1.5rem;
-  padding: 0.6rem;
-  box-shadow: 0 18px 40px -22px rgba(82, 98, 214, 0.25);
-}
-
-.video-canvas {
-  border-radius: 1.1rem;
-  background-color: #16132b;
-}
-
-.video-sound-pill {
-  position: absolute;
-  right: 12px;
-  bottom: 12px;
+  cursor: pointer;
   z-index: 3;
+  box-shadow: 0 12px 28px rgba(43, 45, 102, 0.4);
+  transition: transform 0.18s ease, background-color 0.18s ease;
+}
+
+.figma-video-play-overlay:hover {
+  transform: translate(-50%, -50%) scale(1.08);
+  background: #565acc;
+}
+
+.figma-video-play-overlay .material-symbols-outlined {
+  font-size: 38px;
+}
+
+.figma-video-controls {
+  position: absolute;
+  bottom: 14px;
+  left: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  z-index: 3;
+}
+
+.figma-video-ctrl-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 253, 246, 0.28);
+  background: rgba(23, 24, 37, 0.72);
+  backdrop-filter: blur(8px);
+  color: #fffdf6;
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
-  background-color: rgba(255, 255, 255, 0.94);
-  color: var(--color-ink);
-  border: 1px solid rgba(117, 132, 242, 0.22);
-  border-radius: 999px;
-  padding: 0.38rem 0.85rem;
+  justify-content: center;
   cursor: pointer;
+  transition: background-color 0.2s ease;
 }
 
-/* 3 Circular Steps (4ce3c65 style in #7584f2) */
-.step-circle-calm {
+.figma-video-ctrl-btn:hover {
+  background: rgba(86, 90, 204, 0.92);
+}
+
+.figma-video-ctrl-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 99px;
+  border: 1px solid rgba(255, 253, 246, 0.28);
+  background: rgba(23, 24, 37, 0.72);
+  backdrop-filter: blur(8px);
+  color: #fffdf6;
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.figma-video-ctrl-pill:hover {
+  background: rgba(86, 90, 204, 0.92);
+}
+
+.figma-video-ctrl-pill .material-symbols-outlined {
+  font-size: 18px;
+}
+
+.figma-steps-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding-left: 44px;
+}
+
+.figma-step-card {
   position: relative;
-  width: 82px;
-  height: 82px;
-  border-radius: 50%;
-  background-color: #ffffff;
-  border: 1px solid rgba(117, 132, 242, 0.16);
-  box-shadow: 0 8px 20px -12px rgba(82, 98, 214, 0.24);
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  background: #fffdf6;
+  border: 4px solid #7584f2;
+  border-radius: 20px;
+  padding: 28px 30px 28px 72px;
+  box-shadow: 0 14px 32px rgba(117, 132, 242, 0.12);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
 }
 
-.step-number-badge {
+.figma-step-card:hover {
+  transform: translateX(4px);
+  box-shadow: 0 18px 38px rgba(117, 132, 242, 0.18);
+}
+
+.figma-step-badge {
   position: absolute;
-  top: -4px;
-  right: -4px;
-  width: 26px;
-  height: 26px;
+  left: -46px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 92px;
+  height: 92px;
   border-radius: 50%;
-  background-color: var(--color-primary);
-  color: #ffffff;
-  font-size: 12px;
+  background: #9ea9f9;
+  color: #fffdf6;
+  font-family: var(--font-sans);
   font-weight: 700;
+  font-size: 2.9rem;
   display: flex;
   align-items: center;
   justify-content: center;
+  box-shadow: 0 10px 24px rgba(117, 132, 242, 0.3);
 }
 
-/* Press Marquee */
-.calm-band-tint {
-  background-color: rgba(232, 236, 255, 0.42);
-}
-
-.marquee-container {
-  overflow: hidden;
-  width: 100%;
-  padding: 0.75rem 0;
-  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
-  -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
-}
-
-.marquee-content {
-  display: flex;
-  width: max-content;
-  gap: 1.25rem;
-  animation: pressMarquee 34s linear infinite;
-}
-
-.marquee-container:hover .marquee-content {
-  animation-play-state: paused;
-}
-
-@keyframes pressMarquee {
-  0% { transform: translateX(0); }
-  100% { transform: translateX(-50%); }
-}
-
-.press-card {
-  width: 210px;
-  height: 92px;
-  padding: 1rem 1.25rem;
-  background-color: #ffffff;
-  border: 1px solid rgba(117, 132, 242, 0.12);
-  border-radius: 1.25rem;
-  box-shadow: 0 6px 16px -12px rgba(82, 98, 214, 0.18);
-  transition: transform 0.2s ease, border-color 0.2s ease;
-}
-
-.press-card:hover {
-  transform: translateY(-3px);
-  border-color: rgba(117, 132, 242, 0.35);
-}
-
-.press-logo {
-  max-height: 44px;
-  max-width: 150px;
-  object-fit: contain;
-}
-
-.press-logo-compact {
-  max-height: 52px;
-}
-
-.press-text-logo {
-  font-family: Georgia, serif;
-  font-size: 1.35rem;
-  font-weight: 700;
-  color: var(--color-ink);
-}
-
-/* Testimonials (4ce3c65 soft quote watermark) */
-.quote-watermark {
-  top: 1rem;
-  left: 1rem;
-  font-size: 3rem;
-  color: var(--color-primary-fixed);
-}
-
-.avatar-monogram {
-  width: 42px;
-  height: 42px;
-  border-radius: 50%;
-  background-color: var(--color-primary);
-  color: #ffffff;
+.figma-step-title {
   font-family: var(--font-display);
-  font-weight: 700;
+  font-weight: 800;
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  color: #565acc;
+  margin-bottom: 8px;
+}
+
+.figma-step-desc {
   font-size: 1rem;
+  line-height: 1.55;
+  color: #252525;
+}
+
+.figma-sec-demo {
+  background: linear-gradient(180deg, #9ea9f9 0%, #ccd3fb 45%, #fefcf6 100%);
+  padding: 88px 0 92px;
+}
+
+.figma-sec-families {
+  background: linear-gradient(180deg, #ffffff 0%, #eef0fd 45%, #c9cef8 100%);
+  padding: 96px 0;
+}
+
+.families-deco-ring {
+  position: absolute;
+  right: -260px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 680px;
+  max-width: none;
+  height: auto;
+  opacity: 0.85;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.figma-families-copy {
+  font-size: clamp(1.04rem, 1.45vw, 1.25rem);
+  line-height: 1.6;
+  color: #252525;
+}
+
+.figma-btn-specialists {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: #9ea9f9;
+  color: #252525;
+  padding: 18px 28px;
+  border-radius: 15px;
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 12px 24px rgba(117, 132, 242, 0.24);
+  transition: background-color 0.2s ease, transform 0.18s ease;
+}
+
+.figma-btn-specialists .material-symbols-outlined {
+  color: #fffdf6;
+  font-size: 24px;
+}
+
+.figma-btn-specialists:hover {
+  background: #8794f5;
+  color: #252525;
+  transform: translateY(-2px);
+}
+
+.figma-pillar-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  background: #fffdf6;
+  border-radius: 24px;
+  padding: 26px 28px;
+  box-shadow: 0 14px 32px rgba(86, 90, 204, 0.1);
+  border: 1px solid rgba(117, 132, 242, 0.14);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.figma-pillar-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 20px 38px rgba(86, 90, 204, 0.15);
+}
+
+.figma-pillar-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: 1.32rem;
+  color: #7485f1;
+}
+
+.figma-pillar-desc {
+  font-size: 0.94rem;
+  line-height: 1.55;
+  color: #252525;
+}
+
+.figma-sec-reviews {
+  background: linear-gradient(180deg, #ffffff 0%, #f1f2fd 45%, #c8cdf7 100%);
+  padding: 92px 0 96px;
+}
+
+.figma-review-card {
+  background: #fefcf6;
+  border: 1.5px solid #8895f3;
+  border-radius: 25px;
+  padding: 28px 26px 22px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 14px 30px rgba(86, 90, 204, 0.09);
+}
+
+.figma-stars {
+  display: inline-flex;
+  gap: 4px;
+  color: #f4d473;
+}
+
+.figma-stars .material-symbols-outlined {
+  font-size: 26px;
+  font-variation-settings: 'FILL' 1;
+}
+
+.figma-review-text {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #252525;
+}
+
+.figma-review-footer {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding-top: 16px;
+  border-top: 1px solid #babefd;
+}
+
+.figma-review-avatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  color: #fefcf6;
+  font-family: var(--font-sans);
+  font-weight: 600;
+  font-size: 1.4rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
 }
 
-.avatar-monogram-alt {
-  background-color: var(--color-secondary);
+.avatar-violet {
+  background: #bd95fe;
 }
 
-/* Founders */
-.founder-avatar-round {
-  width: 104px;
-  height: 104px;
+.avatar-periwinkle {
+  background: #8895f3;
+}
+
+.figma-review-author {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #252525;
+}
+
+.figma-rating-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: #252525;
+}
+
+.figma-rating-star {
+  color: #f4d473;
+  font-size: 22px;
+  font-variation-settings: 'FILL' 1;
+}
+
+.marquee-container {
+  overflow: hidden;
+  width: 100%;
+  padding: 10px 0;
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
+
+.marquee-content {
+  display: flex;
+  gap: 22px;
+  width: max-content;
+  animation: figmaMarquee 32s linear infinite;
+}
+
+.marquee-container:hover .marquee-content {
+  animation-play-state: paused;
+}
+
+@keyframes figmaMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.marquee-item {
+  flex-shrink: 0;
+}
+
+.figma-press-card {
+  width: 220px;
+  height: 86px;
+  border-radius: 19px;
+  background: #fefcf6;
+  padding: 14px 20px;
+  box-shadow: 0 8px 20px rgba(86, 90, 204, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.figma-press-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 28px rgba(86, 90, 204, 0.16);
+}
+
+.press-logo {
+  max-height: 46px;
+  max-width: 170px;
+  object-fit: contain;
+}
+
+.press-logo-compact {
+  max-height: 54px;
+}
+
+.press-text-logo {
+  font-family: Georgia, serif;
+  font-weight: 700;
+  font-size: 1.4rem;
+  color: #252525;
+}
+
+.figma-sec-founders {
+  background: linear-gradient(180deg, #fefcf6 0%, #e7e9fc 50%, #c8cdf7 100%);
+  padding: 96px 0 110px;
+}
+
+.founders-deco-ring {
+  position: absolute;
+  left: -300px;
+  top: -70px;
+  width: 520px;
+  max-width: none;
+  height: auto;
+  opacity: 0.72;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.figma-unlam-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: #565acc;
+  text-decoration: none;
+  transition: gap 0.2s ease, color 0.2s ease;
+}
+
+.figma-unlam-link:hover {
+  color: #3f43b2;
+  gap: 12px;
+}
+
+.figma-founder-row {
+  padding: 28px 0;
+}
+
+.figma-founder-name {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(2rem, 3.8vw, 3.2rem);
+  line-height: 1.08;
+  color: #252525;
+}
+
+.figma-founder-role {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #565acc;
+}
+
+.figma-founder-bio {
+  font-family: var(--font-sans);
+  font-size: clamp(1.05rem, 1.7vw, 1.42rem);
+  line-height: 1.5;
+  color: #252525;
+  max-width: 640px;
+}
+
+.figma-founder-linkedin {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 14px;
+  border-radius: 99px;
+  background: rgba(255, 253, 246, 0.8);
+  color: #565acc;
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid rgba(86, 90, 204, 0.2);
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.figma-founder-linkedin:hover {
+  background: #565acc;
+  color: #fffdf6;
+}
+
+.figma-founder-circle {
+  position: relative;
+  width: 310px;
+  height: 310px;
   border-radius: 50%;
+  background: #7584f2;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 22px 44px rgba(86, 90, 204, 0.26);
+}
+
+.figma-founder-cutout {
+  display: block;
   object-fit: cover;
-  object-position: center top;
-  border: 3px solid var(--color-primary-fixed);
+  pointer-events: none;
 }
 
-.btn-founder-social {
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  background-color: var(--color-primary-light);
-  color: var(--color-primary-deep);
+.figma-founder-cutout-victor {
+  width: 118%;
+  max-width: none;
+  height: auto;
+  transform: translateY(6px);
+}
+
+.figma-founder-cutout-juan {
+  width: 75%;
+  height: auto;
+  transform: translateY(20px);
+}
+
+.figma-sec-faq {
+  background: #fffdf6;
+  padding: 88px 0 80px;
+}
+
+.figma-faq-item {
+  background: #fffdf6;
+  border: 2px solid #b5bcf4 !important;
+  border-radius: 21px !important;
+  overflow: hidden;
+}
+
+.figma-faq-btn {
+  background: #fffdf6 !important;
+  color: #454545 !important;
+  font-family: var(--font-sans);
+  font-size: 1.08rem;
+  font-weight: 500;
+  padding: 18px 24px;
+  box-shadow: none !important;
+}
+
+.figma-faq-btn::after {
+  filter: opacity(0.65);
+}
+
+.figma-faq-btn:not(.collapsed) {
+  color: #565acc !important;
+  font-weight: 600;
+}
+
+.figma-faq-body {
+  padding: 0 24px 20px;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #454545;
+}
+
+.figma-sec-cta {
+  background: linear-gradient(180deg, #fffdf6 0%, #c1c8f9 55%, #7584f2 100%);
+  padding: 40px 0 88px;
+}
+
+.figma-cta-card {
+  max-width: 1060px;
+  background: #d9dcf7;
+  border: 1.5px solid #7a88f2;
+  border-radius: 42px;
+  padding: 48px 46px 40px;
+  box-shadow: 0 24px 56px rgba(43, 45, 102, 0.18);
+}
+
+.figma-cta-title {
+  font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.85rem, 3.2vw, 2.55rem);
+  color: #565acc;
+}
+
+.figma-cta-desc {
+  font-size: 1.05rem;
+  line-height: 1.55;
+  color: #454545;
+  max-width: 520px;
+}
+
+.figma-btn-cta-green {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: background-color 0.18s ease, color 0.18s ease;
+  gap: 10px;
+  background: #7ecd8c;
+  color: #fffdf6;
+  padding: 16px 26px;
+  border-radius: 13px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 10px 22px rgba(85, 194, 127, 0.28);
+  transition: background-color 0.2s ease, transform 0.18s ease;
 }
 
-.btn-founder-social:hover {
-  background-color: var(--color-primary);
-  color: #ffffff;
+.figma-btn-cta-green:hover {
+  background: #67bb76;
+  color: #fffdf6;
+  transform: translateY(-2px);
 }
 
-/* FAQ */
-.calm-faq-item {
-  border: 1px solid rgba(117, 132, 242, 0.16) !important;
-  border-radius: 1.15rem !important;
-  overflow: hidden;
-  background-color: var(--surface-canvas);
+.figma-btn-cta-cream {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #fffdf6;
+  color: #565acc;
+  padding: 16px 28px;
+  border-radius: 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.18s ease;
 }
 
-.calm-faq-btn {
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 1.02rem;
-  color: var(--color-primary-deep);
-  background-color: transparent !important;
-  box-shadow: none !important;
-  padding: 1.1rem 1.3rem;
+.figma-btn-cta-cream:hover {
+  background: #ffffff;
+  color: #4347b5;
+  transform: translateY(-2px);
 }
 
-/* Calm CTA Box (4ce3c65 translucent white card + QR + iOS) */
-.calm-cta-box {
-  max-width: 920px;
-  background: rgba(255, 255, 255, 0.88);
-  border-radius: 2rem;
+.figma-qr-card {
+  background: #fffdf6;
+  border: 1.5px solid #565acc;
+  border-radius: 20px;
+  padding: 20px 26px;
+  min-width: 230px;
 }
 
-.calm-qr-card {
-  background-color: var(--surface-canvas);
-  border: 1px solid rgba(117, 132, 242, 0.18);
-  border-radius: 1.25rem;
-  padding: 1rem 1.15rem;
-}
-
-.calm-ios-strip {
-  border-top: 1px solid rgba(117, 132, 242, 0.16);
-}
-
-.calm-ios-input {
-  min-height: 46px;
-  padding: 0.6rem 1rem;
-  border-radius: 0.85rem;
-  border: 1.5px solid rgba(117, 132, 242, 0.28);
-  background-color: #ffffff;
-  color: var(--color-ink);
-  font-size: 0.94rem;
-}
-
-.calm-ios-input:focus {
-  outline: none;
-  border-color: var(--color-primary);
-}
-
-.btn-calm-ios {
-  min-height: 46px;
-  padding: 0.6rem 1.35rem;
-  border-radius: 0.85rem;
-  border: none;
-  background-color: var(--color-primary);
-  color: #ffffff;
+.figma-qr-title {
   font-family: var(--font-display);
   font-weight: 700;
   font-size: 0.92rem;
-  cursor: pointer;
-  transition: background-color 0.2s ease;
+  color: #565acc;
 }
 
-.btn-calm-ios:hover {
-  background-color: var(--color-primary-deep);
+.figma-qr-sub {
+  font-size: 0.74rem;
+  font-weight: 300;
+  color: #454545;
 }
 
-.calm-ios-feedback {
+.figma-ios-strip {
+  margin-top: 34px;
+  padding: 28px 0 8px;
+  border-top: 1px solid #9ba6f3;
+  border-bottom: 1px solid #9ba6f3;
+}
+
+.figma-ios-heading {
   display: inline-flex;
   align-items: center;
-  gap: 0.4rem;
-  font-size: 0.88rem;
+  gap: 8px;
+  font-family: var(--font-display);
   font-weight: 700;
-  padding: 0.4rem 0.85rem;
-  border-radius: 0.75rem;
+  font-size: 1.15rem;
+  color: #565acc;
 }
 
-.calm-ios-feedback.is-success {
-  background-color: var(--color-play-green-soft);
-  color: var(--color-play-green-deep);
+.figma-ios-desc {
+  font-size: 0.92rem;
+  color: #454545;
 }
 
-.calm-ios-feedback.is-error {
-  background-color: #fee2e2;
-  color: #991b1b;
+.figma-ios-input {
+  background: #fffdf6;
+  border: 1.5px solid rgba(117, 132, 242, 0.35);
+  border-radius: 10px;
+  padding: 11px 16px;
+  font-size: 0.92rem;
+  color: #252525;
+  min-height: 44px;
+}
+
+.figma-ios-input:focus {
+  border-color: #565acc;
+  outline: none;
+}
+
+.figma-btn-ios {
+  background: #7584f2;
+  color: #fffdf6;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 26px;
+  font-family: var(--font-sans);
+  font-size: 0.98rem;
+  font-weight: 600;
+  min-height: 44px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.figma-btn-ios:hover {
+  background: #565acc;
+  transform: translateY(-1px);
+}
+
+.figma-ios-feedback {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.figma-ios-feedback.is-success {
+  color: #246c43;
+}
+
+.figma-ios-feedback.is-error {
+  color: #b43c3c;
+}
+
+.figma-sec-support {
+  background: radial-gradient(ellipse 85% 95% at 50% 42%, #7685f2 0%, #99a3f2 55%, #cfd1dd 100%);
+  padding: 96px 0 92px;
+}
+
+.figma-support-title {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  font-size: clamp(2.4rem, 5vw, 4.1rem);
+  line-height: 1.1;
+  color: #fefcf6;
+  letter-spacing: -0.02em;
+}
+
+.figma-support-desc {
+  font-family: var(--font-sans);
+  font-weight: 300;
+  font-size: clamp(1.05rem, 1.7vw, 1.38rem);
+  line-height: 1.5;
+  color: #252525;
+  max-width: 760px;
+}
+
+.figma-support-heart-btn {
+  width: 112px;
+  height: 48px;
+  border-radius: 11px;
+  border: none;
+  background: #fefcf6;
+  color: #7d8bf0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 12px 26px rgba(43, 45, 102, 0.2);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.figma-support-heart-btn:hover {
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 0 18px 32px rgba(43, 45, 102, 0.28);
+}
+
+.figma-support-heart-btn .material-symbols-outlined {
+  font-size: 28px;
+}
+
+@media (max-width: 991.98px) {
+  .figma-sec-hero {
+    min-height: auto;
+    padding-top: 28px;
+  }
+
+  .hero-copy-col {
+    padding-bottom: 20px;
+  }
+
+  .hero-visual-col {
+    min-height: 400px;
+  }
+
+  .hero-deco-ring {
+    width: 390px;
+    right: 50%;
+    transform: translateX(50%);
+    bottom: -60px;
+  }
+
+  .hero-hand-img {
+    max-width: 340px;
+  }
+
+  .figma-phone-player {
+    transform: none;
+    width: 270px;
+  }
+
+  .figma-steps-stack {
+    padding-left: 34px;
+    margin-top: 16px;
+  }
+
+  .figma-step-card {
+    padding: 22px 22px 22px 58px;
+  }
+
+  .figma-step-badge {
+    width: 72px;
+    height: 72px;
+    left: -36px;
+    font-size: 2.2rem;
+  }
+
+  .families-deco-ring,
+  .founders-deco-ring {
+    opacity: 0.35;
+  }
+
+  .figma-founder-circle {
+    width: 250px;
+    height: 250px;
+  }
+
+  .figma-cta-card {
+    border-radius: 28px;
+    padding: 32px 22px 28px;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .figma-btn-hero-green,
+  .figma-btn-hero-cream {
+    width: 100%;
+    min-height: 62px;
+    font-size: 1.02rem;
+  }
+
+  .figma-steps-stack {
+    padding-left: 0;
+  }
+
+  .figma-step-card {
+    padding: 22px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .figma-step-badge {
+    position: static;
+    transform: none;
+    width: 58px;
+    height: 58px;
+    font-size: 1.8rem;
+    margin-bottom: 12px;
+  }
+
+  .figma-pillar-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+    padding: 22px 20px;
+  }
+}
+
+/* Motion & Micro-interactions (GPU-composited + reduced-motion safe) */
+@keyframes figmaHeroFadeUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes figmaHandRise {
+  from { transform: translateY(20px); }
+  to { transform: translateY(0); }
+}
+
+@keyframes figmaRingBreathe {
+  0%, 100% { transform: scale(1) rotate(0deg); }
+  50% { transform: scale(1.035) rotate(3deg); }
+}
+
+@keyframes figmaRingCenterBreathe {
+  0%, 100% { transform: translate(-50%, -50%) scale(1); }
+  50% { transform: translate(-50%, -50%) scale(1.04); }
+}
+
+@keyframes figmaHeartPulse {
+  0%, 100% { transform: scale(1); box-shadow: 0 12px 26px rgba(43, 45, 102, 0.2); }
+  50% { transform: scale(1.05); box-shadow: 0 16px 32px rgba(117, 132, 242, 0.34); }
+}
+
+.figma-hero-title {
+  animation: figmaHeroFadeUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.figma-hero-subtitle {
+  animation: figmaHeroFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+
+.figma-hero-actions {
+  animation: figmaHeroFadeUp 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+}
+
+.hero-hand-img {
+  animation: figmaHandRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-deco-ring,
+.founders-deco-ring {
+  animation: figmaRingBreathe 8s ease-in-out infinite;
+}
+
+.steps-deco-ring {
+  animation: figmaRingCenterBreathe 8s ease-in-out infinite;
+}
+
+.figma-support-heart-btn {
+  animation: figmaHeartPulse 3.2s ease-in-out infinite;
+}
+
+.figma-support-heart-btn:hover {
+  animation: none;
+}
+
+.figma-founder-circle {
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+}
+
+.figma-founder-circle:hover {
+  transform: scale(1.03);
+  box-shadow: 0 26px 52px rgba(86, 90, 204, 0.32);
+}
+
+.figma-btn-hero-green:active,
+.figma-btn-hero-cream:active,
+.figma-btn-specialists:active,
+.figma-btn-cta-green:active,
+.figma-btn-cta-cream:active,
+.figma-btn-ios:active,
+.figma-support-heart-btn:active {
+  transform: scale(0.97);
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .figma-hero-title,
+  .figma-hero-subtitle,
+  .figma-hero-actions,
+  .hero-hand-img,
+  .hero-deco-ring,
+  .steps-deco-ring,
+  .founders-deco-ring,
+  .figma-support-heart-btn,
   .marquee-content {
     animation: none !important;
   }

@@ -1,358 +1,347 @@
-.demo-console {
-  background-color: rgba(255, 255, 255, 0.92);
-  border: 1px solid rgba(117, 132, 242, 0.18);
-  border-radius: 1.75rem;
-  padding: 1.75rem;
-  box-shadow: 0 12px 32px -18px rgba(82, 98, 214, 0.22);
+.figma-demo-shell {
+  background: #fffdf6;
+  border-radius: 44px;
+  padding: 28px 30px 32px;
+  box-shadow: 0 22px 54px rgba(86, 90, 204, 0.12);
+  border: 1px solid rgba(157, 170, 248, 0.35);
 }
 
-.demo-star-badge {
-  width: 46px;
-  height: 46px;
-  border-radius: 1rem;
-  background-color: var(--color-play-yellow-soft);
-  border: 2px solid var(--color-play-yellow);
-  color: #a67c00;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.demo-kicker {
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 1.02rem;
-  color: var(--color-ink);
-  line-height: 1.2;
-}
-
-.demo-progress-text {
-  font-size: 0.88rem;
-  color: var(--color-on-surface-variant);
-  font-weight: 700;
-}
-
-.demo-privacy-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  min-height: 36px;
-  padding: 0.35rem 0.85rem;
-  border-radius: 999px;
-  background-color: var(--color-play-green-soft);
-  border: 1.5px solid rgba(78, 154, 124, 0.32);
-  color: var(--color-play-green-deep);
-  font-size: 0.8rem;
-  font-weight: 700;
-}
-
-.demo-sound-btn {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  background-color: var(--color-primary-light);
-  border: 2px solid var(--border-playful);
-  color: var(--color-primary-deep);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  transition: background-color 0.16s ease, transform 0.14s ease;
-}
-
-.demo-sound-btn:hover {
-  background-color: var(--color-primary-fixed);
-  transform: scale(1.04);
-}
-
-.demo-progress-track {
-  width: 100%;
-  height: 14px;
-  border-radius: 999px;
-  background-color: #eef2ff;
-  overflow: hidden;
-  border: 2px solid var(--border-playful);
-}
-
-.demo-progress-fill {
-  height: 100%;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--color-play-green), #6aaf93);
-  transition: width 0.45s var(--ease-bounce);
-}
-
-/* Vowel Selector Grid (Desktop 5 cols -> Mobile touch horizontal scroll) */
-.demo-selector-grid {
+/* Top 5 Vowel Medals */
+.figma-vowel-strip {
   display: grid;
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: 0.75rem;
-  padding-top: 0.65rem;
+  gap: 14px;
+  max-width: 920px;
+  margin: 0 auto 14px;
+  align-items: center;
 }
 
-.sign-tile {
+.figma-vowel-btn {
   position: relative;
+  border: none;
+  background: transparent;
+  padding: 4px 4px 16px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  min-height: 92px;
-  padding: 0.75rem 0.5rem;
-  border-radius: 1.15rem;
-  background-color: #ffffff;
-  border: 2px solid var(--border-playful);
-  border-bottom: 5px solid #cbd5f8;
   cursor: pointer;
-  transition: transform 0.16s ease, border-color 0.16s ease, background-color 0.16s ease;
+  transition: transform 0.2s ease;
 }
 
-.sign-tile:hover {
-  transform: translateY(-2px);
-  border-color: var(--color-primary);
-  background-color: var(--surface-subtle);
+.figma-vowel-btn:hover {
+  transform: translateY(-4px);
 }
 
-.sign-tile.is-active {
-  background-color: var(--color-primary-light);
-  border-color: var(--color-primary);
-  border-bottom-color: var(--color-primary-deep);
-  transform: translateY(-2px);
+.figma-vowel-btn:active {
+  transform: scale(0.94);
 }
 
-.sign-tile.is-completed {
-  background-color: var(--color-play-green-soft);
-  border-color: #8cc5ad;
-  border-bottom-color: var(--color-play-green);
-}
-
-.sign-tile-img {
-  width: 56px;
-  height: 56px;
+.figma-vowel-img {
+  width: 118px;
+  height: 118px;
   object-fit: contain;
-  margin-bottom: 0.25rem;
-  transition: transform 0.18s ease;
+  display: block;
+  transition: transform 0.22s ease, filter 0.22s ease;
+  filter: drop-shadow(0 6px 12px rgba(117, 132, 242, 0.16));
 }
 
-.sign-tile:hover .sign-tile-img,
-.sign-tile.is-active .sign-tile-img {
+.figma-vowel-btn:not(.is-active) .figma-vowel-img {
+  opacity: 0.86;
+}
+
+.figma-vowel-btn.is-active .figma-vowel-img {
   transform: scale(1.06);
+  opacity: 1;
+  filter: drop-shadow(0 10px 18px rgba(86, 90, 204, 0.26));
 }
 
-.sign-tile-name {
-  font-size: 0.8rem;
-  font-weight: 700;
-  color: var(--color-on-surface-variant);
+.figma-vowel-indicator {
+  width: 64px;
+  height: 7px;
+  border-radius: 99px;
+  background: transparent;
+  margin-top: 8px;
+  transition: background-color 0.2s ease, width 0.2s ease;
 }
 
-.sign-tile-tag {
+.figma-vowel-btn.is-active .figma-vowel-indicator {
+  background: #7484e8;
+}
+
+.figma-vowel-done {
   position: absolute;
-  top: -11px;
-  left: 50%;
-  transform: translateX(-50%);
-  white-space: nowrap;
-  background-color: var(--color-play-yellow);
-  color: var(--color-ink);
-  font-family: var(--font-display);
-  font-size: 0.68rem;
-  font-weight: 700;
-  padding: 0.12rem 0.55rem;
-  border-radius: 999px;
-  border: 1.5px solid var(--color-play-yellow-deep);
-  animation: tagHop 2.2s ease-in-out infinite;
-}
-
-@keyframes tagHop {
-  0%, 75%, 100% { transform: translateX(-50%) translateY(0); }
-  85% { transform: translateX(-50%) translateY(-4px); }
-}
-
-.sign-tile-done {
-  position: absolute;
-  top: -8px;
-  right: -6px;
-  width: 24px;
-  height: 24px;
+  top: 4px;
+  right: 12%;
+  width: 26px;
+  height: 26px;
   border-radius: 50%;
-  background-color: var(--color-play-green);
-  color: #ffffff;
+  background: #55c27f;
+  color: #fffdf6;
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  border: 2px solid #ffffff;
+  box-shadow: 0 4px 10px rgba(85, 194, 127, 0.35);
+  z-index: 2;
 }
 
-/* Guide Card */
-.demo-guide-card {
-  background-color: var(--surface-canvas);
-  border: 2px solid var(--border-playful);
-  border-radius: 1.4rem;
-  padding: 1.4rem;
-}
-
-.demo-guide-badge {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.3rem 0.85rem;
-  border-radius: 999px;
-  font-family: var(--font-display);
-  font-size: 0.8rem;
+.figma-vowel-done .material-symbols-outlined {
+  font-size: 16px;
   font-weight: 700;
 }
 
-.demo-done-pill {
+/* Meta bar */
+.figma-demo-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  padding: 0 4px;
+}
+
+.figma-demo-stars {
   display: inline-flex;
   align-items: center;
-  gap: 0.25rem;
-  padding: 0.25rem 0.7rem;
-  border-radius: 999px;
-  background-color: var(--color-play-green-soft);
-  color: var(--color-play-green-deep);
+  gap: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #565acc;
+}
+
+.figma-star-icon {
+  font-size: 19px;
+  color: #f4d473;
+  font-variation-settings: 'FILL' 1;
+}
+
+.figma-sound-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 1px solid #d0d5f7;
+  background: #fefcf6;
+  color: #565acc;
+  border-radius: 10px;
+  padding: 5px 11px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.figma-sound-toggle:hover {
+  background: #d9dcf7;
+}
+
+.figma-sound-toggle .material-symbols-outlined {
+  font-size: 18px;
+}
+
+/* Left Panel (Figma Frame 7) */
+.figma-guide-panel {
+  background: #fefcf6;
+  border: 1.5px solid #9daaf8;
+  border-radius: 24px;
+  padding: 28px 26px 24px;
+}
+
+.figma-guide-title {
   font-family: var(--font-display);
+  font-weight: 800;
+  font-size: clamp(1.65rem, 2.8vw, 2.35rem);
+  color: #565acc;
+  letter-spacing: -0.02em;
+}
+
+.figma-done-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #e6f5ee;
+  color: #2f7d4f;
   font-size: 0.78rem;
   font-weight: 700;
+  padding: 5px 11px;
+  border-radius: 99px;
 }
 
-.demo-guide-title {
-  font-family: var(--font-display);
-  font-size: 1.55rem;
-  font-weight: 700;
-  color: var(--color-ink);
+.figma-done-badge .material-symbols-outlined {
+  font-size: 16px;
 }
 
-.demo-guide-tip {
+.figma-guide-tip {
   font-size: 0.96rem;
   line-height: 1.55;
-  color: var(--color-on-surface-variant);
+  color: #252525;
 }
 
-.hand-illustration-box {
-  position: relative;
-  border-radius: 1.25rem;
-  padding: 1rem;
+.figma-guide-stage {
+  background: #d9dcf7;
+  border: 1.5px solid #7485f1;
+  border-radius: 26px;
+  min-height: 240px;
   display: flex;
   align-items: center;
   justify-content: center;
-  min-height: 185px;
-  border: 2px dashed rgba(117, 132, 242, 0.28);
+  padding: 18px;
 }
 
-.hand-guide-img {
-  width: 168px;
-  height: 168px;
+.figma-guide-medal {
+  width: 200px;
+  height: 200px;
   object-fit: contain;
-  filter: drop-shadow(0 10px 18px rgba(37, 37, 37, 0.14));
-  transition: transform 0.25s var(--ease-bounce);
+  filter: drop-shadow(0 10px 20px rgba(86, 90, 204, 0.2));
 }
 
-.hand-guide-img.medal-pop {
-  animation: medalElasticPop 0.45s var(--ease-bounce);
+.medal-pop {
+  animation: medalPop 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 
-@keyframes medalElasticPop {
-  0% { transform: scale(0.75) rotate(-6deg); opacity: 0.4; }
-  65% { transform: scale(1.07) rotate(2deg); opacity: 1; }
-  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+@keyframes medalPop {
+  0% { transform: scale(0.86); }
+  100% { transform: scale(1); }
 }
 
-.demo-guide-footnote {
-  display: flex;
-  align-items: center;
-  gap: 0.5rem;
-  font-size: 0.82rem;
-  color: var(--color-on-surface-variant);
-  padding-top: 0.75rem;
-  border-top: 1.5px solid #e7ecfc;
+/* Right Panel (Figma Frame 6) */
+.figma-camera-panel {
+  background: #d9dcf7;
+  border: 1.5px solid #9daaf8;
+  border-radius: 24px;
+  padding: 28px 26px;
+  min-height: 410px;
 }
 
-/* Interactive Stage Card */
-.demo-stage-card {
-  background: linear-gradient(180deg, #f3f8fe 0%, #eef2ff 100%);
-  border: 2px solid var(--border-playful);
-  border-radius: 1.4rem;
-  padding: 1.65rem;
-  min-height: 360px;
-}
-
-.stage-idle,
-.stage-loading,
-.stage-camera,
-.stage-celebration,
-.stage-fallback {
-  animation: stageReveal 0.36s var(--ease-bounce);
-}
-
-@keyframes stageReveal {
-  0% { opacity: 0; transform: translateY(12px) scale(0.98); }
-  100% { opacity: 1; transform: translateY(0) scale(1); }
-}
-
-.stage-camera-bubble {
-  width: 74px;
-  height: 74px;
-  border-radius: 1.4rem;
-  background-color: #ffffff;
-  border: 2px solid #cbd5f8;
-  border-bottom-width: 5px;
-  color: var(--color-primary-deep);
+.figma-camera-icon-box {
+  width: 64px;
+  height: 56px;
+  border-radius: 12px;
+  background: #fffdf6;
+  border: 1.5px solid #7584f2;
   display: flex;
   align-items: center;
   justify-content: center;
-  animation: cameraPulse 2.6s ease-in-out infinite;
+  color: #7484e8;
 }
 
-@keyframes cameraPulse {
-  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(117, 132, 242, 0.32); }
-  50% { transform: scale(1.05); box-shadow: 0 0 0 14px rgba(117, 132, 242, 0); }
+.figma-camera-icon-box .material-symbols-outlined {
+  font-size: 34px;
+  font-variation-settings: 'FILL' 1;
 }
 
-.stage-camera-bubble .material-symbols-outlined {
-  font-size: 36px;
-}
-
-.stage-title {
+.figma-stage-title {
   font-family: var(--font-display);
-  font-size: 1.45rem;
-  font-weight: 700;
-  color: var(--color-ink);
+  font-weight: 800;
+  font-size: 1.32rem;
+  color: #454545;
 }
 
-.stage-desc {
-  max-width: 420px;
-  color: var(--color-on-surface-variant);
-  font-size: 0.96rem;
+.figma-stage-desc {
+  font-size: 0.88rem;
   line-height: 1.55;
+  color: #252525;
+  max-width: 380px;
 }
 
-/* Loading spinner */
+.figma-btn-camera {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #7ecd8c;
+  color: #fffdf6;
+  border: none;
+  border-radius: 13px;
+  padding: 15px 28px;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(85, 194, 127, 0.28);
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.figma-btn-camera:hover {
+  background: #67bb76;
+  transform: translateY(-2px);
+}
+
+.figma-btn-camera:active {
+  transform: scale(0.97);
+}
+
+.figma-btn-indigo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #565acc;
+  color: #fffdf6;
+  border-radius: 13px;
+  padding: 14px 22px;
+  font-size: 0.94rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease, transform 0.15s ease;
+}
+
+.figma-btn-indigo:hover {
+  background: #4448b5;
+  color: #fffdf6;
+  transform: translateY(-2px);
+}
+
+.figma-btn-fallback-link {
+  background: none;
+  border: none;
+  color: #565acc;
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.figma-btn-secondary-sm {
+  background: #fffdf6;
+  color: #565acc;
+  border: 1.5px solid #7584f2;
+  border-radius: 10px;
+  padding: 8px 18px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Spinner */
 .playful-spinner {
-  width: 54px;
-  height: 54px;
+  width: 48px;
+  height: 48px;
   border-radius: 50%;
-  border: 5px solid var(--border-playful);
-  border-top-color: var(--color-primary);
-  animation: demoSpin 0.85s linear infinite;
+  border: 4px solid rgba(117, 132, 242, 0.25);
+  border-top-color: #565acc;
+  animation: spin 0.85s linear infinite;
 }
 
-@keyframes demoSpin {
+@keyframes spin {
   to { transform: rotate(360deg); }
 }
 
-/* Live Camera Viewport */
+/* Camera Live Viewport */
 .camera-viewport {
   position: relative;
   width: 100%;
   aspect-ratio: 4 / 3;
-  border-radius: 1.25rem;
+  border-radius: 18px;
   overflow: hidden;
-  background-color: #1c2038;
-  border: 4px solid #ffffff;
-  box-shadow: 0 14px 30px -12px rgba(37, 37, 37, 0.3);
+  background: #1a1b3a;
+  border: 3px solid #7584f2;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .camera-viewport.is-matching {
-  border-color: var(--color-play-green);
-  box-shadow: 0 0 0 4px rgba(106, 175, 147, 0.35);
+  border-color: #55c27f;
+  box-shadow: 0 0 0 4px rgba(85, 194, 127, 0.28);
 }
 
 .camera-video,
@@ -365,132 +354,117 @@
   transform: scaleX(-1);
 }
 
-.camera-overlay {
-  pointer-events: none;
-}
-
 .camera-top-hud {
   position: absolute;
-  top: 10px;
-  left: 10px;
-  right: 10px;
+  top: 12px;
+  left: 12px;
+  right: 12px;
   display: flex;
-  align-items: center;
   justify-content: space-between;
-  gap: 0.5rem;
+  align-items: center;
+  gap: 8px;
   z-index: 3;
 }
 
 .camera-guide-chip {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  background-color: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(8px);
-  color: var(--color-ink);
-  font-family: var(--font-display);
-  font-size: 0.9rem;
-  font-weight: 700;
-  padding: 0.3rem 0.85rem 0.3rem 0.35rem;
-  border-radius: 999px;
-  border: 2px solid var(--border-playful);
-  box-shadow: 0 6px 16px -6px rgba(37, 37, 37, 0.3);
+  gap: 8px;
+  background: rgba(255, 253, 246, 0.94);
+  color: #252525;
+  padding: 5px 12px 5px 6px;
+  border-radius: 99px;
+  font-size: 0.85rem;
+  font-weight: 600;
 }
 
 .camera-mini-medal {
-  width: 38px;
-  height: 38px;
+  width: 32px;
+  height: 32px;
   object-fit: contain;
 }
 
 .camera-close-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
-  min-height: 44px;
-  background-color: rgba(255, 255, 255, 0.94);
-  color: var(--color-ink);
-  border: 2px solid var(--border-playful);
-  border-radius: 999px;
-  padding: 0.35rem 0.95rem;
-  font-family: var(--font-display);
-  font-size: 0.85rem;
-  font-weight: 700;
+  gap: 5px;
+  background: rgba(37, 37, 37, 0.78);
+  color: #fffdf6;
+  border: none;
+  border-radius: 99px;
+  padding: 7px 13px;
+  font-size: 0.8rem;
+  font-weight: 600;
   cursor: pointer;
-}
-
-.camera-close-btn:hover {
-  background-color: #ffffff;
 }
 
 .camera-bottom-hud {
   position: absolute;
-  left: 10px;
-  right: 10px;
-  bottom: 10px;
+  bottom: 12px;
+  left: 12px;
+  right: 12px;
   z-index: 3;
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
 }
 
 .camera-feedback-pill {
   display: inline-flex;
   align-items: center;
-  justify-content: center;
-  gap: 0.45rem;
-  background-color: rgba(37, 37, 37, 0.84);
-  backdrop-filter: blur(8px);
-  color: #ffffff;
-  padding: 0.55rem 0.95rem;
-  border-radius: 0.9rem;
-  font-family: var(--font-display);
-  font-size: 0.88rem;
-  font-weight: 700;
-  text-align: center;
+  gap: 6px;
+  background: rgba(37, 37, 37, 0.82);
+  color: #fffdf6;
+  padding: 7px 14px;
+  border-radius: 99px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 8px;
 }
 
 .camera-feedback-pill.is-good {
-  background-color: rgba(78, 154, 124, 0.95);
+  background: #55c27f;
+  color: #fffdf6;
 }
 
 .camera-hold-track {
   width: 100%;
-  height: 11px;
-  border-radius: 999px;
-  background-color: rgba(255, 255, 255, 0.34);
+  height: 8px;
+  border-radius: 99px;
+  background: rgba(255, 253, 246, 0.35);
   overflow: hidden;
 }
 
 .camera-hold-fill {
   height: 100%;
-  border-radius: 999px;
-  background: linear-gradient(90deg, var(--color-play-yellow), var(--color-play-green));
+  background: #55c27f;
+  border-radius: 99px;
   transition: width 0.08s linear;
 }
 
 /* Celebration */
 .celebration-trophy {
-  width: 80px;
-  height: 80px;
-  border-radius: 1.5rem;
-  background-color: var(--color-play-yellow-soft);
-  border: 3px solid var(--color-play-yellow);
-  border-bottom-width: 6px;
-  color: #a67c00;
+  width: 68px;
+  height: 68px;
+  border-radius: 50%;
+  background: #fffdf6;
+  color: #f4b83a;
   display: flex;
   align-items: center;
   justify-content: center;
-  animation: trophyPop 0.5s var(--ease-bounce);
+  box-shadow: 0 8px 20px rgba(86, 90, 204, 0.16);
 }
 
 .celebration-trophy .material-symbols-outlined {
-  font-size: 40px;
+  font-size: 36px;
 }
 
-@keyframes trophyPop {
-  0% { transform: scale(0.6); }
-  100% { transform: scale(1); }
+.figma-celebration-pill,
+.figma-fallback-pill {
+  display: inline-block;
+  background: #fffdf6;
+  color: #565acc;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 5px 14px;
+  border-radius: 99px;
 }
 
 .confetti-layer {
@@ -501,151 +475,90 @@
 
 .confetti-dot {
   position: absolute;
-  top: -12px;
-  width: 10px;
-  height: 10px;
-  border-radius: 3px;
-  background-color: var(--color-play-yellow);
-  animation: confettiFall 1.8s ease-out forwards;
+  top: -10px;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: #7584f2;
+  animation: confettiFall 2.2s ease-in infinite;
 }
 
-.confetti-dot:nth-child(3n) { background-color: var(--color-play-green); }
-.confetti-dot:nth-child(3n + 1) { background-color: var(--color-primary); }
-.confetti-dot:nth-child(4n) { background-color: var(--color-accent-magenta); }
+.confetti-dot:nth-child(3n) { background: #55c27f; }
+.confetti-dot:nth-child(3n+1) { background: #f4d473; }
 
 @keyframes confettiFall {
   0% { transform: translateY(0) rotate(0deg); opacity: 1; }
-  100% { transform: translateY(280px) rotate(320deg); opacity: 0; }
+  100% { transform: translateY(340px) rotate(360deg); opacity: 0; }
 }
 
 /* Fallback Quiz */
 .fallback-notice {
   display: flex;
-  align-items: flex-start;
-  gap: 0.5rem;
-  padding: 0.75rem 1rem;
-  border-radius: 1rem;
-  background-color: var(--color-play-yellow-soft);
-  border: 1.5px solid var(--color-play-yellow);
-  color: var(--color-warm-amber-text);
-  font-size: 0.88rem;
-  font-weight: 700;
+  align-items: center;
+  gap: 8px;
+  background: #fffdf6;
+  color: #454545;
+  padding: 10px 14px;
+  border-radius: 12px;
+  font-size: 0.82rem;
 }
 
 .quiz-option-btn {
   text-align: left;
-  min-height: 48px;
-  padding: 0.85rem 1.15rem;
-  border-radius: 1rem;
-  background-color: #ffffff;
-  border: 2px solid var(--border-playful);
-  border-bottom-width: 4px;
-  font-family: var(--font-display);
-  font-weight: 700;
-  color: var(--color-ink);
+  background: #fffdf6;
+  border: 1.5px solid #9daaf8;
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #252525;
   cursor: pointer;
-  transition: transform 0.14s ease, border-color 0.16s ease, background-color 0.16s ease;
+  transition: border-color 0.18s ease, background-color 0.18s ease;
 }
 
 .quiz-option-btn:hover {
-  border-color: var(--color-primary);
-  background-color: var(--surface-subtle);
-  transform: translateY(-1px);
+  border-color: #565acc;
+  background: #f5f6ff;
 }
 
 .quiz-wrong-msg {
-  color: #b91c1c;
-  font-weight: 700;
-  font-size: 0.9rem;
+  color: #b43c3c;
+  font-size: 0.84rem;
+  font-weight: 600;
 }
-
-.btn-link-subtle {
-  background: transparent;
-  border: none;
-  min-height: 44px;
-  padding: 0.4rem 0.6rem;
-  color: var(--color-primary-deep);
-  font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 0.92rem;
-  text-decoration: underline;
-  cursor: pointer;
-}
-
-/* ==========================================================================
-   MOBILE-FIRST TOUCH OPTIMIZATIONS (375px - 767px)
-   ========================================================================== */
 
 @media (max-width: 767.98px) {
-  .demo-console {
-    padding: 1.15rem;
-    border-radius: 1.4rem;
+  .figma-demo-shell {
+    border-radius: 28px;
+    padding: 18px 16px 22px;
   }
 
-  /* Horizontal snap carousel so 5 tiles never squish on 375px screens */
-  .demo-selector-grid {
-    display: flex;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    -webkit-overflow-scrolling: touch;
-    gap: 0.65rem;
-    padding: 0.85rem 0.15rem 0.35rem;
-    scrollbar-width: none;
+  .figma-vowel-strip {
+    gap: 6px;
   }
 
-  .demo-selector-grid::-webkit-scrollbar {
-    display: none;
+  .figma-vowel-img {
+    width: 60px;
+    height: 60px;
   }
 
-  .sign-tile {
-    flex: 0 0 84px;
-    scroll-snap-align: start;
-    min-height: 88px;
-    padding: 0.65rem 0.35rem;
+  .figma-vowel-indicator {
+    width: 32px;
+    height: 5px;
   }
 
-  .sign-tile-img {
-    width: 48px;
-    height: 48px;
+  .figma-guide-panel,
+  .figma-camera-panel {
+    padding: 20px 18px;
+    min-height: auto;
   }
 
-  .demo-guide-card {
-    padding: 1.15rem;
+  .figma-guide-stage {
+    min-height: 185px;
   }
 
-  .hand-illustration-box {
-    min-height: 150px;
-    padding: 0.75rem;
-  }
-
-  .hand-guide-img {
-    width: 136px;
-    height: 136px;
-  }
-
-  .demo-stage-card {
-    padding: 1.15rem;
-    min-height: 290px;
-  }
-
-  /* Natural vertical portrait selfie ratio on phones */
-  .camera-viewport {
-    aspect-ratio: 3 / 4;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .playful-spinner,
-  .celebration-trophy,
-  .confetti-dot,
-  .sign-tile-tag,
-  .hand-guide-img.medal-pop,
-  .stage-idle,
-  .stage-loading,
-  .stage-camera,
-  .stage-celebration,
-  .stage-fallback,
-  .stage-camera-bubble {
-    animation: none !important;
+  .figma-guide-medal {
+    width: 155px;
+    height: 155px;
   }
 }

@@ -1,69 +1,73 @@
-<header class="calm-navbar sticky-top" [class.is-scrolled]="isScrolled">
-  <div class="container">
-    <nav class="navbar navbar-expand-lg py-3" aria-label="Navegación principal">
-      <div class="container-fluid px-0">
-        <!-- Brand -->
+<header class="figma-navbar-header" [class.is-scrolled]="isScrolled">
+  <div class="container d-flex justify-content-center">
+    <nav class="figma-navbar-pill" aria-label="Navegación principal">
+      <div class="figma-navbar-bar">
+        <!-- Brand Logo -->
         <a
-          class="navbar-brand d-flex align-items-center gap-2 calm-brand"
+          class="figma-brand-link"
           routerLink="/"
-          (click)="closeMenu('')"
+          (click)="closeMenu('inicio')"
+          aria-label="Comuseñas Inicio"
         >
           <img
             src="assets/logo_con_bordes.webp"
             alt="Comuseñas"
-            width="32"
-            height="32"
-            class="calm-brand-icon"
+            width="46"
+            height="46"
+            class="figma-brand-logo"
           />
-          <span>Comuseñas</span>
+          <span class="figma-brand-mobile-name d-md-none">Comuseñas</span>
         </a>
+
+        <!-- Desktop Links -->
+        <ul class="figma-nav-list d-none d-md-flex">
+          <li *ngFor="let item of navItems" class="figma-nav-item">
+            <a
+              class="figma-nav-link"
+              [routerLink]="item.route"
+              [fragment]="item.fragment"
+              [class.is-active]="activeKey === item.label"
+              (click)="closeMenu(item.label)"
+            >
+              {{ item.label }}
+            </a>
+          </li>
+        </ul>
 
         <!-- Mobile Toggler -->
         <button
-          class="navbar-toggler shadow-none border-0 px-1"
+          class="figma-mobile-toggler d-md-none"
           type="button"
           (click)="toggleMenu()"
           [attr.aria-expanded]="isMenuOpen"
-          aria-controls="calmNav"
+          aria-controls="figmaMobileNav"
           aria-label="Abrir menú de navegación"
         >
-          <span class="material-symbols-outlined fs-2 text-brand-deep">
+          <span class="material-symbols-outlined">
             {{ isMenuOpen ? 'close' : 'menu' }}
           </span>
         </button>
+      </div>
 
-        <!-- Clean Nav Links (4ce3c65 style) -->
-        <div
-          class="collapse navbar-collapse"
-          [class.show]="isMenuOpen"
-          id="calmNav"
-        >
-          <ul class="navbar-nav ms-auto gap-3 gap-lg-4 mt-3 mt-lg-0 align-items-lg-center">
-            <li *ngFor="let item of navItems" class="nav-item">
-              <a
-                class="nav-link calm-nav-link p-0"
-                [routerLink]="item.route"
-                [fragment]="item.fragment"
-                [class.active]="activeKey === item.label"
-                (click)="closeMenu(item.label)"
-              >
-                {{ item.label }}
-              </a>
-            </li>
-            <li class="nav-item mt-2 mt-lg-0">
-              <a
-                href="https://play.google.com/store/apps/details?id=com.ars.comusenias&hl=es_AR"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="btn-calm-nav"
-                (click)="closeMenu()"
-              >
-                <span class="material-symbols-outlined" style="font-size: 17px;" aria-hidden="true">download</span>
-                <span>Descargar App</span>
-              </a>
-            </li>
-          </ul>
-        </div>
+      <!-- Mobile Dropdown -->
+      <div
+        id="figmaMobileNav"
+        class="figma-mobile-menu d-md-none"
+        [class.is-open]="isMenuOpen"
+      >
+        <ul class="figma-mobile-list">
+          <li *ngFor="let item of navItems">
+            <a
+              class="figma-nav-link"
+              [routerLink]="item.route"
+              [fragment]="item.fragment"
+              [class.is-active]="activeKey === item.label"
+              (click)="closeMenu(item.label)"
+            >
+              {{ item.label }}
+            </a>
+          </li>
+        </ul>
       </div>
     </nav>
   </div>

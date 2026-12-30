@@ -1,0 +1,209 @@
+<section class="swiss-grid-bg py-5">
+  <div class="container py-4">
+    <div class="row justify-content-center">
+      <div class="col-lg-10">
+        <!-- Hero Header -->
+        <div class="tech-eyebrow mb-3">
+          <span class="tech-eyebrow-dot" aria-hidden="true"></span>
+          <span>ALFABETO DACTILOLÓGICO LSA · LEY 27.710</span>
+        </div>
+
+        <h1 class="font-display-md text-ink mb-3">
+          Abecedario en Lengua de Señas Argentina (LSA): guía y práctica interactiva con IA<span class="accent-square-dot" aria-hidden="true"></span>
+        </h1>
+
+        <p class="font-body-lg text-on-surface-variant mb-4">
+          Aprendé el <strong>abecedario dactilológico de la Lengua de Señas Argentina (LSA)</strong> paso a paso. Probá ahora mismo las vocales frente a tu cámara con la Inteligencia Artificial de <strong>Comuseñas</strong> y descargá la app gratuita para dominar todas las letras y el vocabulario cotidiano.
+        </p>
+
+        <div class="d-flex flex-wrap gap-3 mb-5">
+          <a href="#demo-abecedario" class="btn-precision-primary">
+            <span class="material-symbols-outlined fs-5" aria-hidden="true">videocam</span>
+            <span>Practicar vocales con cámara</span>
+          </a>
+          <a
+            [href]="playStoreUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-precision-ghost px-3"
+          >
+            <span>Instalar app gratis (Android)</span>
+            <span class="material-symbols-outlined fs-5" aria-hidden="true">download</span>
+          </a>
+        </div>
+
+        <!-- Extractable Direct Answer Block for AI Search (GEO) -->
+        <div class="swiss-card mb-5" style="border-color: var(--border-brand-subtle);">
+          <div class="font-mono-tech text-brand-primary mb-2">RESPUESTA RÁPIDA</div>
+          <p class="font-body-md text-ink mb-0">
+            El <strong>abecedario de la Lengua de Señas Argentina (LSA)</strong> —también llamado <strong>alfabeto dactilológico argentino</strong>— representa de forma manual las letras del español (de la A a la Z, incluyendo la <strong>Ñ</strong> y dígrafos propios como <strong>CH</strong> y <strong>LL</strong>) para deletrear nombres propios, apellidos y palabras sin seña asignada. En <strong>Comuseñas</strong> podés practicar las vocales online desde tu navegador y descargar la app gratuita para Android con validación en tiempo real por cámara e Inteligencia Artificial.
+          </p>
+        </div>
+
+        <!-- Interactive Vowel Demo Section -->
+        <div id="demo-abecedario" class="mb-5 scroll-anchor">
+          <div class="d-flex flex-wrap align-items-end justify-content-between gap-2 mb-3">
+            <div>
+              <div class="font-mono-tech text-brand-primary mb-1">PRÁCTICA INTERACTIVA EN VIVO</div>
+              <h2 class="font-title-md text-ink mb-1">Probá las vocales del abecedario LSA con tu cámara</h2>
+              <p class="font-body-md text-on-surface-variant mb-0">
+                Elegí una vocal (A, E, I, O, U), activá la cámara y nuestra IA valida la postura de tu mano al instante. Todo ocurre de forma local y privada en tu navegador.
+              </p>
+            </div>
+          </div>
+
+          <app-sign-demo></app-sign-demo>
+
+          <!-- Conversion Banner Right Below the Demo -->
+          <div class="install-cta-banner mt-4">
+            <div class="row align-items-center g-3">
+              <div class="col-12 col-md-8">
+                <span class="badge rounded-pill badge-brand-primary px-2 py-1 mb-2" style="font-size: 11px;">
+                  100% Gratis · Google Play
+                </span>
+                <h3 class="font-title-md text-ink mb-1">
+                  ¿Querés practicar el abecedario completo (A–Z) y vocabulario diario?
+                </h3>
+                <p class="font-body-md text-on-surface-variant mb-0">
+                  En la app de <strong>Comuseñas</strong> tenés el abecedario completo, números, saludos, familia, emociones, minijuegos y seguimiento por código QR para familias y docentes.
+                </p>
+              </div>
+              <div class="col-12 col-md-4 d-flex flex-column align-items-md-end gap-2">
+                <a
+                  [href]="playStoreUrl"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-precision-primary w-100 justify-content-center"
+                >
+                  <span>Descargar Comuseñas</span>
+                  <span class="material-symbols-outlined btn-arrow fs-5" aria-hidden="true">arrow_forward</span>
+                </a>
+                <a routerLink="/ios" class="small text-brand-primary text-decoration-none fw-semibold">
+                  ¿Usás iPhone/iPad? Anotate a la lista iOS →
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual Quick Reference: 5 Vowels in LSA -->
+        <div class="mb-5">
+          <div class="font-mono-tech text-brand-primary mb-1">GUÍA VISUAL RÁPIDA</div>
+          <h2 class="font-title-md text-ink mb-3">Cómo hacer las 5 vocales en Lengua de Señas Argentina</h2>
+          <div class="row g-3">
+            <div *ngFor="let item of vowelsGuide" class="col-12 col-sm-6 col-lg-4">
+              <article class="swiss-card h-100 vowel-guide-card">
+                <div class="d-flex align-items-center gap-3 mb-2">
+                  <img
+                    [src]="item.image"
+                    [alt]="'Letra ' + item.letter + ' en Lengua de Señas Argentina (LSA)'"
+                    width="64"
+                    height="64"
+                    class="vowel-thumb"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <div>
+                    <span class="font-mono-tech text-brand-primary d-block" style="font-size: 0.72rem;">VOCAL LSA</span>
+                    <h3 class="h5 fw-bold text-ink mb-0">Letra {{ item.letter }}</h3>
+                  </div>
+                </div>
+                <p class="font-body-md text-on-surface-variant mb-0">
+                  {{ item.description }}
+                </p>
+              </article>
+            </div>
+            <div class="col-12 col-sm-6 col-lg-4">
+              <article class="swiss-card h-100 d-flex flex-column justify-content-between" style="border-color: var(--border-brand-subtle);">
+                <div>
+                  <span class="font-mono-tech text-brand-primary d-block mb-1" style="font-size: 0.72rem;">CONSONANTES Y MÁS</span>
+                  <h3 class="h5 fw-bold text-ink mb-2">B, C, D, F... hasta la Z y Ñ</h3>
+                  <p class="font-body-md text-on-surface-variant mb-3">
+                    Continuá con todas las consonantes, números y frases cotidianas guiadas en la app gratuita de Comuseñas.
+                  </p>
+                </div>
+                <a
+                  [href]="playStoreUrl"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn-precision-primary w-100 justify-content-center"
+                >
+                  <span>Abrir en Google Play</span>
+                  <span class="material-symbols-outlined btn-arrow fs-5" aria-hidden="true">arrow_forward</span>
+                </a>
+              </article>
+            </div>
+          </div>
+        </div>
+
+        <!-- Key Characteristics of Argentine Manual Alphabet -->
+        <div class="swiss-card mb-5">
+          <div class="font-mono-tech text-brand-primary mb-2">PARTICULARIDADES DE LA LSA</div>
+          <h2 class="font-title-md text-ink mb-3">Qué tenés que saber del alfabeto dactilológico argentino</h2>
+          <div class="row g-3 font-body-md text-on-surface-variant">
+            <div class="col-md-6">
+              <div class="p-3 rounded-3 bg-surface-subtle h-100">
+                <h3 class="h6 fw-bold text-ink mb-2">Letras con movimiento y letra Ñ</h3>
+                <p class="mb-0">
+                  Mientras la mayoría de las letras son configuraciones estáticas de la mano, letras como la <strong>J</strong> y la <strong>Z</strong> requieren trazar su forma en el aire, y la <strong>Ñ</strong> parte de la N sumando un movimiento característico.
+                </p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="p-3 rounded-3 bg-surface-subtle h-100">
+                <h3 class="h6 fw-bold text-ink mb-2">100% LSA oficial (Ley Nacional 27.710)</h3>
+                <p class="mb-0">
+                  La Lengua de Señas Argentina no es universal ni igual a la ASL (EE.UU.) o la LSE (España). Incluye dígrafos propios del español como <strong>CH</strong> y <strong>LL</strong> y respeta las variantes consensuadas por la comunidad sorda argentina.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visible FAQs -->
+        <div class="mb-5">
+          <div class="font-mono-tech text-brand-primary mb-1">PREGUNTAS FRECUENTES</div>
+          <h2 class="font-title-md text-ink mb-3">Dudas comunes sobre el abecedario en LSA</h2>
+          <div class="d-flex flex-column gap-3">
+            <article *ngFor="let faq of faqs" class="swiss-card">
+              <h3 class="h6 fw-bold text-ink mb-2">{{ faq.question }}</h3>
+              <p class="font-body-md text-on-surface-variant mb-0">{{ faq.answer }}</p>
+            </article>
+          </div>
+        </div>
+
+        <!-- Final CTA Card -->
+        <div class="swiss-card text-center">
+          <h2 class="font-title-md text-ink mb-2">Empezá a practicar Lengua de Señas Argentina hoy</h2>
+          <p class="font-body-md text-on-surface-variant mb-4">
+            Instalá Comuseñas gratis en tu celular Android y aprendé el abecedario, números y señas cotidianas con corrección en tiempo real.
+          </p>
+          <div class="d-flex flex-wrap justify-content-center gap-3">
+            <a
+              [href]="playStoreUrl"
+              class="btn-precision-primary"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <span>Instalar gratis en Google Play</span>
+              <span class="material-symbols-outlined btn-arrow fs-5" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a routerLink="/mejores-apps-aprender-lengua-de-senas-argentina" class="btn-precision-ghost px-3">
+              <span>Ver comparativa de apps LSA</span>
+              <span class="material-symbols-outlined fs-5" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a
+              href="https://www.instagram.com/comusenias/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-precision-ghost px-3"
+            >
+              <span>Seguinos en &#64;comusenias</span>
+              <span class="material-symbols-outlined fs-5" aria-hidden="true">open_in_new</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

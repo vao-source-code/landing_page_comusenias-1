@@ -9,6 +9,7 @@ import { EspecialistasFamiliasComponent } from './pages/especialistas-familias/e
 import { SobreNosotrosUnlamComponent } from './pages/sobre-nosotros-unlam/sobre-nosotros-unlam.component';
 import { LinksComponent } from './pages/links/links.component';
 import { AyudanosComponent } from './pages/ayudanos/ayudanos.component';
+import { AbecedarioLsaComponent } from './pages/abecedario-lsa/abecedario-lsa.component';
 import { RouteSeoData } from './services/seo.service';
 
 const routes: Routes = [
@@ -35,6 +36,19 @@ const routes: Routes = [
         path: '/ios',
         ogType: 'website',
         breadcrumbName: 'Lista de espera iOS'
+      } as RouteSeoData
+    }
+  },
+  {
+    path: 'abecedario-lengua-de-senas-argentina',
+    component: AbecedarioLsaComponent,
+    data: {
+      seo: {
+        title: 'Abecedario en Lengua de Señas Argentina (LSA) con Demo IA | Comuseñas',
+        description: 'Aprendé el abecedario dactilológico de la Lengua de Señas Argentina (LSA). Practicá las vocales (A, E, I, O, U) en vivo con tu cámara e IA y descargá Comuseñas gratis.',
+        path: '/abecedario-lengua-de-senas-argentina',
+        ogType: 'article',
+        breadcrumbName: 'Abecedario LSA'
       } as RouteSeoData
     }
   },

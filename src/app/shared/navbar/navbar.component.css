@@ -1,68 +1,145 @@
-.calm-navbar {
-  background-color: rgba(255, 255, 255, 0.94);
+.figma-navbar-header {
+  position: sticky;
+  top: 0;
+  z-index: 1030;
+  padding: 18px 12px 10px;
+  pointer-events: none;
+  transition: padding 0.25s ease;
+}
+
+.figma-navbar-header.is-scrolled {
+  padding: 10px 12px 8px;
+}
+
+.figma-navbar-pill {
+  pointer-events: auto;
+  width: 100%;
+  max-width: 710px;
+  background: rgba(158, 169, 249, 0.94);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid rgba(117, 132, 242, 0.12);
-  z-index: 1030;
-  transition: box-shadow 0.25s ease;
+  border-radius: 20px;
+  padding: 11px 22px;
+  box-shadow: 0 8px 24px rgba(86, 90, 204, 0.14);
+  transition: box-shadow 0.25s ease, background-color 0.25s ease;
 }
 
-.calm-navbar.is-scrolled {
-  box-shadow: 0 8px 24px -18px rgba(82, 98, 214, 0.28);
+.figma-navbar-header.is-scrolled .figma-navbar-pill {
+  background: rgba(158, 169, 249, 0.98);
+  box-shadow: 0 14px 34px rgba(86, 90, 204, 0.24);
 }
 
-.calm-brand {
-  font-family: var(--font-display);
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--color-primary-deep);
+.figma-navbar-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.figma-brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   text-decoration: none;
+  flex-shrink: 0;
 }
 
-.calm-brand:hover {
-  color: var(--color-primary);
-}
-
-.calm-brand-icon {
-  border-radius: 8px;
+.figma-brand-logo {
+  width: 46px;
+  height: 46px;
+  border-radius: 12px;
   object-fit: contain;
+  display: block;
 }
 
-.calm-nav-link {
+.figma-brand-mobile-name {
   font-family: var(--font-display);
-  font-size: 0.92rem;
-  font-weight: 700;
-  color: var(--color-on-surface-variant) !important;
-  border-bottom: 2px solid transparent;
-  padding-bottom: 4px !important;
-  transition: color 0.2s ease, border-color 0.2s ease;
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: #fffdf6;
+  letter-spacing: -0.01em;
 }
 
-.calm-nav-link:hover,
-.calm-nav-link.active {
-  color: var(--color-primary-deep) !important;
-  border-bottom-color: var(--color-primary);
+.figma-nav-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+  gap: 6px;
+  margin-left: 16px;
 }
 
-.btn-calm-nav {
+.figma-nav-item {
+  display: flex;
+}
+
+.figma-nav-link {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 0.4rem;
-  background-color: var(--color-primary);
-  color: #ffffff;
+  padding: 6px 15px;
+  border-radius: 11px;
   font-family: var(--font-display);
-  font-weight: 700;
-  font-size: 0.88rem;
-  padding: 0.5rem 1.05rem;
-  border-radius: 999px;
+  font-size: 1.04rem;
+  font-weight: 600;
+  color: #565acc;
   text-decoration: none;
-  box-shadow: 0 6px 16px -8px rgba(117, 132, 242, 0.6);
-  transition: background-color 0.2s ease, transform 0.16s ease;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
 }
 
-.btn-calm-nav:hover {
-  background-color: var(--color-primary-deep);
+.figma-nav-link:hover {
+  color: #2b2d66;
+  background-color: rgba(255, 253, 246, 0.28);
+}
+
+.figma-nav-link.is-active {
+  background-color: #7584f2;
+  color: #f5f5f6;
+}
+
+.figma-nav-link.is-active:hover {
+  background-color: #6574ea;
   color: #ffffff;
-  transform: translateY(-1px);
+}
+
+.figma-mobile-toggler {
+  background: rgba(255, 253, 246, 0.25);
+  border: none;
+  border-radius: 12px;
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #565acc;
+  cursor: pointer;
+}
+
+.figma-mobile-menu {
+  display: none;
+  padding-top: 12px;
+  margin-top: 10px;
+  border-top: 1px solid rgba(86, 90, 204, 0.2);
+}
+
+.figma-mobile-menu.is-open {
+  display: block;
+}
+
+.figma-mobile-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.figma-mobile-list .figma-nav-link {
+  width: 100%;
+  justify-content: flex-start;
+  padding: 10px 14px;
 }

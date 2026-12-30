@@ -101,6 +101,46 @@ const ROUTES = [
     `
   },
   {
+    slug: 'abecedario-lengua-de-senas-argentina',
+    title: 'Abecedario en Lengua de Señas Argentina (LSA) con Demo IA | Comuseñas',
+    description:
+      'Aprendé el abecedario dactilológico de la Lengua de Señas Argentina (LSA). Practicá las vocales (A, E, I, O, U) en vivo con tu cámara e IA y descargá Comuseñas gratis.',
+    ogType: 'article',
+    breadcrumbName: 'Abecedario LSA',
+    bodyHtml: `
+      <header>
+        <h1>Abecedario en Lengua de Señas Argentina (LSA): guía y práctica interactiva con IA</h1>
+        <p>Aprendé el alfabeto dactilológico de la Lengua de Señas Argentina (LSA, Ley Nacional 27.710). Probá las vocales frente a tu cámara con Inteligencia Artificial y descargá Comuseñas gratis en Google Play para practicar todo el abecedario y vocabulario cotidiano.</p>
+      </header>
+      <main>
+        <section>
+          <h2>Respuesta rápida</h2>
+          <p>El abecedario de la Lengua de Señas Argentina (LSA) o alfabeto dactilológico argentino representa de forma manual las letras del español (A a Z, incluyendo la Ñ y dígrafos propios como CH y LL) para deletrear nombres propios, apellidos y palabras sin seña específica. En Comuseñas podés practicar las vocales online con cámara e IA y descargar la app gratuita para Android.</p>
+        </section>
+        <section>
+          <h2>Cómo hacer las 5 vocales en Lengua de Señas Argentina</h2>
+          <ul>
+            <li><strong>Letra A:</strong> Puño cerrado relajado con el pulgar apoyado al costado, apuntando hacia arriba.</li>
+            <li><strong>Letra E:</strong> Pulgar e índice formando una "C" abierta, con los otros tres dedos cerrados.</li>
+            <li><strong>Letra I:</strong> Mano cerrada dejando únicamente el dedo índice extendido hacia arriba.</li>
+            <li><strong>Letra O:</strong> Punta del pulgar y del índice juntas en círculo, con los otros tres dedos arriba.</li>
+            <li><strong>Letra U:</strong> Dedo índice y meñique extendidos hacia arriba, con los dedos del medio cerrados.</li>
+          </ul>
+        </section>
+        <section>
+          <h2>Particularidades del alfabeto dactilológico argentino</h2>
+          <p>La LSA (Ley Nacional 27.710) no es universal y difiere de la ASL o la LSE. Incluye letras con movimiento como la J y la Z, la letra Ñ y dígrafos propios del español como CH y LL. Se realiza con la mano dominante manteniendo consistencia.</p>
+        </section>
+        <nav>
+          <a href="/">Inicio</a> |
+          <a href="/mejores-apps-aprender-lengua-de-senas-argentina">Mejores Apps de LSA</a> |
+          <a href="/especialistas-y-familias">Especialistas y Familias</a> |
+          <a href="https://play.google.com/store/apps/details?id=com.ars.comusenias&hl=es_AR">Descargar Comuseñas gratis en Google Play</a>
+        </nav>
+      </main>
+    `
+  },
+  {
     slug: 'mejores-apps-aprender-lengua-de-senas-argentina',
     title: 'Mejores Apps para Aprender Lengua de Señas Argentina (LSA) | Comuseñas',
     description:

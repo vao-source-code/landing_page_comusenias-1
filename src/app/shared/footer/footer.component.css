@@ -1,63 +1,113 @@
-.playful-footer {
-  background-color: #ffffff;
-  border-top: 2px solid var(--border-playful);
+.figma-footer {
+  background: radial-gradient(ellipse 75% 115% at 50% 0%, #565acc 0%, #2b2d66 96%);
+  color: #bbc1f4;
+  padding: 58px 0 34px;
 }
 
-.footer-divider {
-  border-bottom: 2px solid var(--color-primary-light);
+.figma-footer-inner {
+  max-width: 1080px;
 }
 
-.footer-brand-name {
+.figma-footer-top {
+  border-bottom: 1px solid rgba(130, 143, 242, 0.45);
+}
+
+.figma-footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.figma-footer-logo {
+  width: 54px;
+  height: 54px;
+  border-radius: 14px;
+  object-fit: contain;
+}
+
+.figma-footer-wordmark {
   font-family: var(--font-display);
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--color-primary-deep);
+  font-weight: 800;
+  font-size: 1.7rem;
+  line-height: 1.05;
+  letter-spacing: 0.02em;
+  color: #828ff2;
 }
 
-.footer-heading {
+.figma-footer-tagline {
   font-family: var(--font-display);
-  font-size: 0.95rem;
   font-weight: 700;
-  color: var(--color-ink);
+  font-size: 0.98rem;
+  color: #bbc1f4;
+  line-height: 1.2;
 }
 
-.footer-link {
-  color: var(--color-on-surface-variant);
-  text-decoration: none;
-  font-weight: 700;
-  transition: color 0.16s ease;
+.figma-footer-desc {
+  font-size: 0.82rem;
+  line-height: 1.6;
+  color: #bbc1f4;
+  max-width: 315px;
 }
 
-.footer-link:hover {
-  color: var(--color-primary);
-}
-
-.footer-social-btn {
-  width: 44px;
-  height: 44px;
-  border-radius: 50%;
-  background-color: var(--color-primary-light);
-  color: var(--color-primary-deep);
+.figma-social-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: rgba(130, 143, 242, 0.18);
+  color: #bbc1f4;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   text-decoration: none;
-  border: 2px solid var(--border-playful);
-  transition: transform 0.16s ease, background-color 0.16s ease, color 0.16s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
 }
 
-.footer-social-btn:hover {
-  background-color: var(--color-primary);
-  color: #ffffff;
+.figma-social-btn:hover {
+  background: #7584f2;
+  color: #fffdf6;
   transform: translateY(-2px);
 }
 
-.footer-law-badge {
+.figma-footer-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   font-family: var(--font-display);
   font-weight: 700;
-  font-size: 0.8rem;
-  padding: 0.25rem 0.75rem;
-  border-radius: 999px;
-  background-color: var(--color-primary-light);
-  color: var(--color-primary-deep);
+  font-size: 0.95rem;
+  color: #828ff2;
+}
+
+.figma-heading-bar {
+  width: 5px;
+  height: 16px;
+  border-radius: 99px;
+  background-color: #9e6ffc;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.figma-footer-links {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.figma-footer-link {
+  color: #bbc1f4;
+  text-decoration: none;
+  font-size: 0.84rem;
+  font-weight: 400;
+  transition: color 0.18s ease, padding-left 0.18s ease;
+}
+
+.figma-footer-link:hover {
+  color: #fffdf6;
+  padding-left: 4px;
+}
+
+.figma-footer-bottom {
+  font-size: 0.75rem;
+  font-weight: 300;
+  color: #828ff2;
 }

@@ -1,9 +1,13 @@
 import { Component, OnInit, OnDestroy } from '@angular/core';
+import { Router, NavigationEnd } from '@angular/router';
+import { Subscription } from 'rxjs';
+import { filter } from 'rxjs/operators';
 
 export interface NavItem {
   label: string;
   route: string;
   fragment?: string;
+  exact?: boolean;
 }
 
 @Component({
@@ -13,27 +17,32 @@ export interface NavItem {
 })
 export class NavbarComponent implements OnInit, OnDestroy {
   public isMenuOpen = false;
-  public activeKey = '';
-  public scrollProgress = 0;
+  public activeKey = 'inicio';
   public isScrolled = false;
 
   private scrollListener?: () => void;
+  private routerSub?: Subscription;
 
   public readonly navItems: NavItem[] = [
-    { label: 'Probar Demo', route: '/', fragment: 'probar-demo' },
-    { label: 'Cómo se juega', route: '/', fragment: 'como-funciona' },
-    { label: 'Familias y Especialistas', route: '/especialistas-y-familias' },
-    { label: 'Prensa', route: '/', fragment: 'prensa' },
-    { label: 'Contacto', route: '/contacto' },
+    { label: 'inicio', route: '/', exact: true },
+    { label: 'nosotros', route: '/', fragment: 'fundadores' },
+    { label: 'probar demo', route: '/', fragment: 'probar-demo' },
+    { label: 'ayudanos', route: '/ayudanos' },
+    { label: 'contacto', route: '/contacto' },
   ];
 
+  constructor(private router: Router) {}
+
   ngOnInit(): void {
+    this.syncActiveFromUrl(this.router.url);
+    this.routerSub = this.router.events
+      .pipe(filter((e): e is NavigationEnd => e instanceof NavigationEnd))
+      .subscribe((e) => this.syncActiveFromUrl(e.urlAfterRedirects));
+
     if (typeof window !== 'undefined') {
       this.scrollListener = () => {
         const scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
-        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-        this.isScrolled = scrollTop > 16;
-        this.scrollProgress = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        this.isScrolled = scrollTop > 20;
       };
       window.addEventListener('scroll', this.scrollListener, { passive: true });
       this.scrollListener();
@@ -41,8 +50,26 @@ export class NavbarComponent implements OnInit, OnDestroy {
   }
 
   ngOnDestroy(): void {
+    this.routerSub?.unsubscribe();
     if (this.scrollListener && typeof window !== 'undefined') {
       window.removeEventListener('scroll', this.scrollListener);
+    }
+  }
+
+  private syncActiveFromUrl(url: string): void {
+    const [path, fragment] = url.split('#');
+    if (fragment === 'probar-demo') {
+      this.activeKey = 'probar demo';
+    } else if (fragment === 'fundadores' || path.startsWith('/sobre-nosotros') || path.startsWith('/about')) {
+      this.activeKey = 'nosotros';
+    } else if (path === '/' || path === '' || path === '/ios') {
+      this.activeKey = 'inicio';
+    } else if (path.startsWith('/ayudanos')) {
+      this.activeKey = 'ayudanos';
+    } else if (path.startsWith('/contacto') || path.startsWith('/contact')) {
+      this.activeKey = 'contacto';
+    } else {
+      this.activeKey = '';
     }
   }
 

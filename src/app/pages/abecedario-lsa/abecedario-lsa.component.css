@@ -1,0 +1,26 @@
+.scroll-anchor {
+  scroll-margin-top: 96px;
+}
+
+.install-cta-banner {
+  background: linear-gradient(135deg, #f3f5ff 0%, #f8f5ff 100%);
+  border: 1.5px solid var(--border-brand-subtle);
+  border-radius: 20px;
+  padding: 1.5rem;
+}
+
+.vowel-guide-card {
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+
+.vowel-guide-card:hover {
+  transform: translateY(-2px);
+}
+
+.vowel-thumb {
+  border-radius: 14px;
+  background-color: #f3f5ff;
+  object-fit: contain;
+  flex-shrink: 0;
+  padding: 4px;
+}
