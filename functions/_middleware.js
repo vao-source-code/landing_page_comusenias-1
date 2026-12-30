@@ -135,8 +135,13 @@ export async function onRequest(context) {
     });
   }
 
-  // 4. Normal HTML request -> Pages serves prerendered <slug>/index.html (200) or 404.html (404)
-  const response = await next();
+  // 4. Normal HTML request -> serve prerendered route directly with HTTP 200 (avoiding 308 trailing-slash redirect)
+  let response;
+  if (KNOWN_ROUTES.has(normalizedPath) && normalizedPath !== '/' && env?.ASSETS) {
+    response = await env.ASSETS.fetch(new URL(`${normalizedPath}/`, url.origin));
+  } else {
+    response = await next();
+  }
   const headers = applySecurityHeaders(new Headers(response.headers));
   const existingVary = headers.get('Vary');
   if (!existingVary) {
