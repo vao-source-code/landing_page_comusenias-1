@@ -1,17 +1,19 @@
 /**
- * Cloudflare Worker para Comuseñas — AgentReady 100/100
+ * Cloudflare Worker (legado / standalone) para Comuseñas — AgentReady 100/100
+ *
+ * NOTA: Al migrar el hosting a Cloudflare Pages, esta lógica fue integrada
+ * automáticamente en `functions/_middleware.js` (Cloudflare Pages Functions),
+ * por lo que no hace falta desplegar este Worker por separado.
  *
  * Resuelve los 2 checks ESSENTIAL de Is Agentic en el edge de Cloudflare (plan gratis):
  * 1. Markdown content negotiation (`Accept: text/markdown` -> `Content-Type: text/markdown` + `Vary: Accept`)
  * 2. Real HTTP 404 para rutas inexistentes (con cuerpo Markdown cuando el agente pide `text/markdown`)
- *
- * Instalación rápida en Cloudflare Dashboard:
- * 1. Workers & Pages -> Create Worker -> pegar este archivo -> Deploy.
- * 2. Settings -> Triggers -> Routes -> agregar: `xn--comuseas-i3a.com.ar/*`
  */
 
 const KNOWN_ROUTES = new Set([
   '/',
+  '/ios',
+  '/abecedario-lengua-de-senas-argentina',
   '/mejores-apps-aprender-lengua-de-senas-argentina',
   '/especialistas-y-familias',
   '/sobre-nosotros-unlam',
